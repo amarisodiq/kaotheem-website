@@ -1,0 +1,76 @@
+export const productGroups = [
+  {
+    title: "Penetrant Testing",
+    abbreviation: "PT",
+    description:
+      "Visible and fluorescent penetrants, developers and removers for a range of penetrant inspection applications.",
+    products: [
+      { code: "FLUXO P125", name: "Red Dye Penetrant" },
+      { code: "FLUXO P139", name: "Red Dye Penetrant" },
+      { code: "FLUXO P172", name: "Biodegradable Red Dye Penetrant" },
+      { code: "FLUXO PHT", name: "High-Temperature Red Dye Penetrant" },
+      { code: "FLUXO P502", name: "Water-Based Fluorescent Penetrant" },
+      { code: "FLUXO P501", name: "Water-Based Fluorescent Penetrant" },
+      { code: "FLUXO P500", name: "Water-Based Fluorescent Penetrant" },
+      { code: "FLUXO P502-AF", name: "Anti-Foaming Fluorescent Penetrant" },
+      { code: "FLUXO 8701", name: "Fluorescent Penetrant – Level 1" },
+      { code: "FLUXO 8702", name: "Fluorescent Penetrant – Level 2" },
+      { code: "FLUXO 8703", name: "Fluorescent Penetrant – Level 3" },
+      { code: "FLUXO R175", name: "Solvent-Based Wet Developer" },
+      { code: "FLUXO R180", name: "Solvent-Based Wet Developer" },
+      { code: "FLUXO RHT", name: "High-Temperature Developer" },
+      { code: "FLUXO RD1", name: "Dry Developer" },
+      { code: "FLUXO S190", name: "Cleaner / Remover" },
+      { code: "FLUXO N150", name: "Cleaner / Remover" },
+      { code: "FLUXO N130", name: "Cleaner / Remover" },
+      { code: "FLUXO NHT", name: "High-Temperature Remover" },
+    ],
+  },
+  {
+    title: "Magnetic Particle Inspection",
+    abbreviation: "MPI",
+    description:
+      "Black and fluorescent magnetic inks, contrast paints, magnetic powders and carrier fluids.",
+    products: [
+      { code: "FLUXO 2", name: "Strippable White Contrast Paint" },
+      { code: "FLUXO 3", name: "Black Magnetic Particle Suspension" },
+      { code: "FLUXO 4", name: "White Contrast Paint" },
+      { code: "FLUXO 5", name: "White Contrast Paint Remover" },
+      { code: "FLUXO 6", name: "Fluorescent Magnetic Particle Suspension" },
+      { code: "FLUXO 6D", name: "Fluorescent Magnetic Ink" },
+      { code: "FLUXO 7", name: "White Contrast Paint" },
+      { code: "FLUXO 9", name: "Fluorescent Magnetic Powder" },
+      { code: "FLUXO 11", name: "Fluorescent Magnetic Powder" },
+      { code: "FLUXO 12", name: "Black Magnetic Particle Powder" },
+      { code: "FLUXO 13", name: "Grey Magnetic Powder" },
+      { code: "FLUXO 15", name: "Black Magnetic Powder" },
+      { code: "FLUXO L", name: "Fluorescent Magnetic Powder" },
+      { code: "FLUXO 22D", name: "Fluorescent Magnetic Powder" },
+      { code: "FLUXO 215", name: "Water-Based Black Magnetic Ink" },
+      { code: "FLUXO 302", name: "Water-Based Fluorescent MPI Concentrate" },
+      { code: "FLUXO 307", name: "Water-Based Fluorescent Magnetic Ink" },
+      { code: "FLUXO FS015", name: "Carrier Fluid" },
+    ],
+  },
+  {
+    title: "Ultrasonic Testing",
+    abbreviation: "UT",
+    description:
+      "Ultrasonic couplants and additives for ultrasonic inspection applications.",
+    products: [
+      { code: "FLUXO US-1", name: "Powder-Form Ultrasonic Couplant" },
+      { code: "FLUXO US-3 And FLUXO US-9", name: "Uncoloured / Blue Ultrasonic Couplant Gel" },
+      { code: "FLUXO US-90", name: "Ultrasonic System Additive" },
+    ],
+  },
+  {
+    title: "Leak Detection",
+    abbreviation: "LD",
+    description:
+      "Fluorescent tracer products for detecting leaks in hydraulic, oil-based and water systems.",
+    products: [
+      { code: "FLUXO FT931", name: "Fluorescent Tracer for Oil-Based Systems" },
+      { code: "FLUXO FT959", name: "Fluorescent Tracer for Water Systems" },
+    ],
+  },
+];
