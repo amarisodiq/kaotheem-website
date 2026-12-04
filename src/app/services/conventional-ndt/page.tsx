@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import type { Metadata } from "next";
 import ScrollReveal from "@/components/ui/ScrollReveal";
@@ -6,7 +5,7 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 export const metadata: Metadata = {
   title: "Conventional NDT Services in Nigeria",
   description:
-    "Kaotheem Energy Services provides conventional non-destructive testing services including VT, UT, ET, MT, PT, SWUT and PMI for industrial asset inspection.",
+  "Kaotheem Energy Services provides conventional NDT services including Visual Testing (VT), Ultrasonic Testing (UT), Magnetic Particle Testing (MT), Liquid Penetrant Testing (PT), Radiographic Testing (RT), Eddy Current Testing (ET) and Positive Material Identification (PMI) in Nigeria.",
   alternates: {
     canonical: "/services/conventional-ndt",
   },
@@ -26,49 +25,97 @@ const methods = [
     code: "VT",
     title: "Visual Testing",
     description:
-      "Visual examination of accessible surfaces and components to identify visible defects, surface damage, corrosion and other indications requiring further assessment.",
+      "Visual examination of materials, welds and components to identify visible defects, surface damage, corrosion and other irregularities.",
+    defects: [
+      "Surface cracks",
+      "Corrosion and rust",
+      "Weld surface defects",
+      "Dents and deformation",
+      "Surface damage",
+    ],
   },
   {
     number: "02",
     code: "UT",
     title: "Ultrasonic Testing",
     description:
-      "Ultrasonic inspection used to assess material condition and detect internal discontinuities in suitable components and structures.",
+      "Uses high-frequency sound waves to examine suitable materials and components for internal discontinuities and assess material thickness.",
+    defects: [
+      "Internal cracks",
+      "Lack of fusion",
+      "Laminations",
+      "Internal inclusions",
+      "Wall thinning",
+    ],
   },
   {
     number: "03",
-    code: "ET",
-    title: "Eddy Current Testing",
-    description:
-      "An electromagnetic inspection method used to identify discontinuities and assess material conditions in electrically conductive materials.",
-  },
-  {
-    number: "04",
     code: "MT",
     title: "Magnetic Particle Testing",
     description:
-      "A surface and near-surface inspection method for detecting relevant discontinuities in suitable ferromagnetic materials.",
+      "Uses magnetic fields and magnetic particles to identify surface and near-surface discontinuities in suitable ferromagnetic materials.",
+    defects: [
+      "Surface cracks",
+      "Near-surface cracks",
+      "Seams",
+      "Laps",
+      "Weld discontinuities",
+    ],
+  },
+  {
+    number: "04",
+    code: "PT",
+    title: "Liquid Penetrant Testing",
+    description:
+      "Uses liquid penetrant to reveal surface-breaking discontinuities in suitable non-porous materials.",
+    defects: [
+      "Surface cracks",
+      "Porosity open to the surface",
+      "Pinholes",
+      "Seams",
+      "Surface-breaking weld defects",
+    ],
   },
   {
     number: "05",
-    code: "PT",
-    title: "Penetrant Testing",
+    code: "RT",
+    title: "Radiographic Testing",
     description:
-      "A liquid penetrant inspection method used to reveal surface-breaking discontinuities in non-porous materials.",
+      "Uses X-rays or gamma rays to examine suitable components for internal discontinuities through radiographic imaging.",
+    defects: [
+      "Porosity",
+      "Slag inclusions",
+      "Internal cavities",
+      "Incomplete penetration",
+      "Some forms of lack of fusion",
+    ],
   },
   {
     number: "06",
-    code: "SWUT",
-    title: "Shear Wave Ultrasonic Testing",
+    code: "ET",
+    title: "Eddy Current Testing",
     description:
-      "An ultrasonic inspection technique using angled sound waves to examine components and identify internal discontinuities.",
+      "Uses electromagnetic induction to examine electrically conductive materials for discontinuities and material variations.",
+    defects: [
+      "Surface cracks",
+      "Near-surface cracks",
+      "Corrosion",
+      "Pitting",
+      "Wall thickness variations",
+    ],
   },
   {
     number: "07",
     code: "PMI",
     title: "Positive Material Identification",
     description:
-      "Material verification testing used to identify alloy composition and support material identification requirements.",
+      "Identifies material alloy composition to help verify that materials meet specified composition requirements.",
+    defects: [
+      "Incorrect alloy grade",
+      "Material mix-ups",
+      "Unexpected alloy composition",
+      "Elemental composition deviations",
+    ],
   },
 ];
 
@@ -101,13 +148,17 @@ export default function ConventionalNDTPage() {
 
               <h1 className="text-5xl font-bold leading-tight sm:text-6xl lg:text-7xl">
                 Conventional
-                <span className="block text-blue-400">NDT Services.</span>
+                <span className="block text-blue-400">
+                  Non-Destructive Testing (NDT).
+                </span>
               </h1>
 
               <p className="mt-8 max-w-2xl text-lg leading-8 text-slate-300">
-                Reliable non-destructive testing solutions to examine
-                materials, identify discontinuities and support the integrity
-                of industrial assets.
+                Kaotheem Energy Services provides conventional non-destructive
+                testing (NDT) services for inspecting welds, materials,
+                pipelines and industrial equipment. Our methods help identify
+                defects and assess asset condition without damaging the
+                components inspected.
               </p>
 
               <div className="mt-10 flex flex-wrap gap-4">
@@ -136,8 +187,8 @@ export default function ConventionalNDTPage() {
           <ScrollReveal direction="left">
             <div className="relative aspect-[4/3] overflow-hidden border border-white/10">
               <Image
-                src="/images/industrial-tube-inspection.jpeg"
-                alt="Industrial inspection and testing"
+                src="/images/magnetic-particle-testing.jpg"
+                alt="Magnetic particle testing"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
@@ -152,19 +203,20 @@ export default function ConventionalNDTPage() {
               </p>
 
               <h2 className="mt-5 text-3xl font-bold leading-tight sm:text-4xl">
-                Understanding Asset Condition Without Destructive Testing.
+                Reliable Inspection for Materials, Welds & Industrial Assets.
               </h2>
 
               <p className="mt-7 leading-8 text-slate-400">
-                Conventional Non-Destructive Testing involves inspection
-                techniques used to examine materials, components and
-                structures without damaging their intended serviceability.
+                Conventional Non-Destructive Testing (NDT) uses established
+                inspection methods to examine materials, welds, components and
+                structures without causing damage to the items being inspected.
               </p>
 
               <p className="mt-5 leading-8 text-slate-400">
-                Kaotheem Energy Services provides a range of conventional
-                inspection methods designed to support defect identification,
-                material assessment and industrial asset integrity.
+                Kaotheem Energy Services provides conventional NDT solutions to
+                help identify surface and internal discontinuities, evaluate
+                material condition and support quality control and industrial
+                asset integrity.
               </p>
 
               <a
@@ -213,13 +265,29 @@ export default function ConventionalNDTPage() {
                     </span>
                   </div>
 
-                  <h3 className="mt-9 text-xl font-bold">
-                    {method.title}
-                  </h3>
+                  <h3 className="mt-9 text-xl font-bold">{method.title}</h3>
 
                   <p className="mt-5 text-sm leading-7 text-slate-400">
                     {method.description}
                   </p>
+
+                  <div className="mt-6">
+                    <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-300">
+                      Detectable Defects & Conditions
+                    </h4>
+
+                    <ul className="mt-4 space-y-2">
+                      {method.defects.map((defect) => (
+                        <li
+                          key={defect}
+                          className="flex items-start gap-3 text-sm text-slate-400"
+                        >
+                          <span className="text-blue-400">✓</span>
+                          <span>{defect}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
 
                   <div className="mt-8 border-t border-white/10 pt-5">
                     <a
@@ -246,14 +314,14 @@ export default function ConventionalNDTPage() {
               </p>
 
               <h2 className="mt-5 text-3xl font-bold leading-tight sm:text-4xl">
-                Supporting Industrial Asset Integrity.
+                NDT Inspection Across Industrial Assets & Equipment.
               </h2>
 
               <p className="mt-6 leading-8 text-slate-400">
-                Conventional NDT methods can support inspection activities
-                across suitable industrial equipment, materials and
-                structures. The appropriate method depends on the material,
-                component geometry, inspection objective and applicable
+                Our conventional NDT methods support inspection of welds,
+                pipelines, storage tanks, pressure-containing components and
+                industrial structures. The inspection method is selected
+                according to the material, component condition and inspection
                 requirements.
               </p>
 
@@ -269,12 +337,12 @@ export default function ConventionalNDTPage() {
           <ScrollReveal direction="right">
             <div className="grid grid-cols-2 gap-4">
               {[
-                "Pipelines",
+                "Welds & Welded Joints",
+                "Pipelines & Pipework",
                 "Storage Tanks",
-                "Welded Components",
+                "Pressure Vessels",
+                "Structural Steel",
                 "Industrial Equipment",
-                "Structural Components",
-                "Process Facilities",
               ].map((item, index) => (
                 <div
                   key={item}
@@ -295,32 +363,64 @@ export default function ConventionalNDTPage() {
         </div>
       </section>
 
-      {/* Related Services */}
+      {/* RELATED SERVICES */}
       <section className="bg-[#071321]">
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-10">
           <ScrollReveal>
-            <div className="flex flex-col justify-between gap-8 border border-white/10 bg-[#0d2034] p-8 md:flex-row md:items-center md:p-12">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-400">
-                  Explore More
-                </p>
+            <div className="mb-12 max-w-2xl">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-400">
+                Related Services
+              </p>
 
-                <h2 className="mt-4 text-2xl font-bold sm:text-3xl">
-                  Looking for Advanced Inspection Technologies?
-                </h2>
+              <h2 className="mt-4 text-3xl font-bold sm:text-4xl">
+                Explore More Inspection Solutions.
+              </h2>
 
-                <p className="mt-4 max-w-xl text-sm leading-7 text-slate-400">
-                  Explore our advanced NDT capabilities and specialized
-                  inspection methods.
-                </p>
-              </div>
+              <p className="mt-4 leading-8 text-slate-400">
+                Explore other inspection and asset integrity services offered by
+                Kaotheem Energy Services.
+              </p>
+            </div>
 
-              <a
-                href="/services/advanced-ndt"
-                className="inline-flex shrink-0 items-center justify-center bg-blue-600 px-7 py-4 text-sm font-semibold transition hover:bg-blue-500"
-              >
-                Explore Advanced NDT →
-              </a>
+            <div className="grid gap-5 md:grid-cols-3">
+              {[
+                {
+                  title: "Advanced NDT Services",
+                  description:
+                    "Specialized inspection technologies for evaluating critical industrial assets.",
+                  href: "/services/advanced-ndt",
+                },
+                {
+                  title: "Asset Integrity Services",
+                  description:
+                    "Inspection and engineering support for assessing industrial asset condition.",
+                  href: "/services/asset-integrity",
+                },
+                {
+                  title: "Tank Inspection Services",
+                  description:
+                    "Inspection and condition assessment of industrial storage tanks.",
+                  href: "/services/tank-inspection",
+                },
+              ].map((service) => (
+                <a
+                  key={service.title}
+                  href={service.href}
+                  className="group border border-white/10 bg-[#0d2034] p-7 transition hover:-translate-y-1 hover:border-blue-500/60"
+                >
+                  <h3 className="text-xl font-bold transition group-hover:text-blue-400">
+                    {service.title}
+                  </h3>
+
+                  <p className="mt-4 text-sm leading-7 text-slate-400">
+                    {service.description}
+                  </p>
+
+                  <span className="mt-7 inline-block text-sm font-semibold text-blue-400">
+                    Explore Service →
+                  </span>
+                </a>
+              ))}
             </div>
           </ScrollReveal>
         </div>
@@ -328,23 +428,28 @@ export default function ConventionalNDTPage() {
 
       {/* CTA */}
       <section className="bg-blue-600">
-        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 px-6 py-16 md:flex-row md:items-center lg:px-10">
+        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 px-6 py-20 md:flex-row md:items-center lg:px-10">
           <div>
-            <h2 className="text-3xl font-bold sm:text-4xl">
-              Need Conventional NDT Services?
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-100">
+              Need an Inspection?
+            </p>
+
+            <h2 className="mt-4 text-3xl font-bold sm:text-4xl">
+              Planning an NDT Inspection?
             </h2>
 
-            <p className="mt-4 max-w-2xl leading-7 text-blue-100">
-              Contact Kaotheem Energy Services to discuss your inspection
-              requirements.
+            <p className="mt-4 max-w-2xl leading-8 text-blue-100">
+              Talk to Kaotheem Energy Services about your weld, pipeline, tank
+              or industrial equipment inspection requirements.
             </p>
           </div>
 
           <a
             href="/contact"
-            className="inline-flex shrink-0 items-center justify-center bg-[#071321] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[#10243a]"
+            className="inline-flex w-fit items-center gap-3 bg-white px-7 py-4 text-sm font-semibold text-blue-700 transition hover:bg-slate-100"
           >
-            Contact Our Team →
+            Request an Inspection
+            <span>→</span>
           </a>
         </div>
       </section>
