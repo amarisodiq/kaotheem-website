@@ -405,6 +405,29 @@ export default function Home() {
         </div>
       </section>
 
+            {/* Company Statistics */}
+      <section className="border-y border-white/10 bg-[#0a1929]">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 divide-y divide-white/10 px-6 py-12 sm:grid-cols-3 sm:divide-x sm:divide-y-0 lg:px-10">
+          {[
+            { number: "15+", label: "Years Experience" },
+            { number: "150+", label: "Projects Completed" },
+            { number: "50+", label: "Certified Experts" },
+          ].map((stat) => (
+            <div
+              key={stat.label}
+              className="px-6 py-8 text-center sm:py-6"
+            >
+              <p className="text-4xl font-bold tracking-tight text-blue-400 sm:text-5xl">
+                {stat.number}
+              </p>
+              <p className="mt-3 text-sm font-medium uppercase tracking-[0.15em] text-slate-400">
+                {stat.label}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* SREM TECHNOLOGIES INTRODUCTION */}
       <section className="border-b border-white/10 bg-[#0a1929]">
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-10 lg:py-24">

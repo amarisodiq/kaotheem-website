@@ -20,120 +20,226 @@ export const metadata: Metadata = {
   },
 };
 
+
 const services = [
   {
     number: "01",
     title: "Conventional NDT Services",
     description:
-      "Conventional non-destructive testing for assessing material and component condition.",
+      "Non-destructive testing methods for examining materials, welds and industrial components without damaging their intended function.",
     category: "Inspection & Testing",
+    scope: ["Visual Testing (VT)", "Ultrasonic Testing (UT)", "Magnetic Particle Testing (MT)", "Liquid Penetrant Testing (PT)", "Radiographic Testing (RT)", "Eddy Current Testing (ET)", "PMI"],
     href: "/services/conventional-ndt",
   },
   {
     number: "02",
     title: "Advanced NDT Services",
     description:
-      "Advanced inspection methods for evaluating industrial assets and components.",
+      "Specialized inspection techniques for evaluating welds, pipelines, structures and critical industrial components.",
     category: "Advanced Inspection",
+    scope: ["PAUT", "TOFD", "LRUT / GWUT", "PEC", "ACFM", "Digital Radiography", "MFL"],
     href: "/services/advanced-ndt",
   },
   {
     number: "03",
     title: "Asset Integrity & Inspection Services",
     description:
-      "Inspection and non-destructive testing services supporting asset condition assessment and integrity management.",
-    category: "Inspection & Testing",
+      "Inspection and engineering support for assessing asset condition, identifying deterioration and supporting integrity management.",
+    category: "Asset Integrity",
+    scope: ["Asset condition assessment", "Corrosion monitoring", "Risk-based inspection support", "Fitness-for-service assessment"],
     href: "/services/asset-integrity",
   },
   {
     number: "04",
     title: "Rope Access Services",
     description:
-      "Specialized access services for elevated and difficult-to-reach industrial locations.",
+      "Specialized access solutions for inspection and maintenance activities in elevated and difficult-to-reach industrial locations.",
     category: "Specialized Services",
+    scope: ["Industrial rope access", "Elevated structure access", "Offshore access support", "Inspection access"],
     href: "/services/rope-access",
   },
   {
     number: "05",
-    title: "Mechanical Services",
-    description:
-      "Mechanical engineering support for industrial facilities, equipment and operations.",
-    category: "Engineering",
-    href: "/services/mechanical",
-  },
-  {
-    number: "06",
-    title: "Fabric Maintenance Services",
-    description:
-      "Fabric maintenance support for industrial structures, equipment and facilities.",
-    category: "Maintenance",
-    href: "/services/fabric-maintenance",
-  },
-  {
-    number: "07",
-    title: "Electrical Services",
-    description:
-      "Electrical engineering and technical support for industrial facilities and operations.",
-    category: "Engineering",
-    href: "/services/electrical",
-  },
-  {
-    number: "08",
-    title: "Instrumentation Services",
-    description:
-      "Instrumentation services supporting industrial systems, equipment and operations.",
-    category: "Technical Services",
-    href: "/services/instrumentation",
-  },
-  {
-    number: "09",
     title: "Engineering & Procurement Services",
     description:
-      "Engineering and procurement support for industrial projects and operational requirements.",
+      "Engineering coordination and procurement support for industrial projects, equipment and operational requirements.",
     category: "Project Support",
+    scope: ["Engineering support", "Technical procurement", "Equipment sourcing", "Material coordination"],
     href: "/services/engineering-procurement",
   },
   {
-    number: "10",
-    title: "Maintenance & Repair Services",
-    description:
-      "Maintenance and repair support for industrial equipment, systems and facilities.",
-    category: "Maintenance",
-    href: "/services/maintenance-repair",
-  },
-  {
-    number: "11",
+    number: "06",
     title: "Training & Consultancy Services",
     description:
-      "Technical training and consultancy support for industrial and engineering activities.",
+      "Technical training and consultancy support for inspection, engineering and industrial operations.",
     category: "Professional Services",
+    scope: ["Technical training", "NDT consultancy", "Engineering consultancy", "Technical advisory"],
     href: "/services/training-consultancy",
   },
   {
-    number: "12",
+    number: "07",
     title: "Civil & Construction Services",
     description:
-      "Civil engineering and construction support for industrial infrastructure and projects.",
+      "Civil engineering and construction support for industrial infrastructure and development projects.",
     category: "Construction",
+    scope: ["Civil works", "Structural construction", "Foundation works", "Infrastructure support"],
     href: "/services/civil-construction",
   },
   {
-    number: "13",
+    number: "08",
     title: "Helideck Inspection Services",
     description:
-      "Inspection services for helidecks and associated offshore facilities.",
+      "Inspection and assessment of offshore helidecks and associated facilities.",
     category: "Inspection",
+    scope: ["Helideck condition inspection", "Structural assessment", "Safety equipment inspection", "Inspection reporting"],
     href: "/services/helideck-inspection",
   },
   {
+    number: "09",
+    title: "Tank Inspection Services",
+    description:
+      "Inspection and condition assessment of industrial storage tanks to help identify corrosion, defects and structural deterioration.",
+    category: "Inspection",
+    scope: ["Storage tank inspection", "Corrosion assessment", "Weld inspection", "Leak detection"],
+    href: "/services/tank-inspection",
+  },
+  {
+    number: "10",
+    title: "Tank Cleaning & Desludging",
+    description:
+      "Tank cleaning and sludge removal support for industrial storage facilities and hydrocarbon storage operations.",
+    category: "Industrial Services",
+    scope: ["Tank cleaning", "Sludge removal", "Tank preparation", "Waste handling"],
+    href: "/services/tank-cleaning",
+  },
+  {
+    number: "11",
+    title: "Hull & Structural Inspection",
+    description:
+      "Inspection services for marine vessels, offshore structures and industrial steel structures.",
+    category: "Marine & Structural",
+    scope: ["Hull condition inspection", "Structural inspection", "Corrosion assessment", "NDT support"],
+    href: "/services/hull-structural-inspection",
+  },
+  {
+    number: "12",
+    title: "Hull Cleaning Services",
+    description:
+      "Marine hull cleaning services to remove accumulated marine growth and fouling from vessel surfaces.",
+    category: "Marine Services",
+    scope: ["Underwater hull cleaning", "Marine growth removal", "Hull surface cleaning", "Propeller cleaning"],
+    href: "/services/hull-cleaning",
+  },
+  {
+    number: "13",
+    title: "NDT Consumables",
+    description:
+      "Supply of non-destructive testing consumables and inspection materials for industrial inspection operations.",
+    category: "Products & Supply",
+    scope: ["Magnetic particle testing materials", "Penetrant testing materials", "Inspection accessories", "NDT supplies"],
+    href: "/services/ndt-consumables",
+  },
+  {
     number: "14",
+    title: "Engineering & Software Solutions",
+    description:
+      "Engineering support and digital solutions designed to address technical and operational requirements.",
+    category: "Digital Solutions",
+    scope: ["Engineering solutions", "Custom software", "Technical data management", "Digital workflow support"],
+    href: "/services/software-solutions",
+  },
+  {
+    number: "15",
+    title: "Equipment Hiring & Sales",
+    description:
+      "Equipment supply and rental support for non-destructive testing, inspection and industrial operations.",
+    category: "Equipment & Supply",
+    scope: ["NDT equipment rental", "Inspection equipment sales", "Equipment sourcing", "Technical support"],
+    href: "/services/equipment-hiring-sales",
+  },
+  {
+    number: "16",
+    title: "Crewing Services",
+    description:
+      "Provision of qualified maritime personnel to support vessel operations, offshore activities and marine workforce requirements.",
+    category: "Marine Services",
+    scope: ["Marine crew recruitment", "Deck officers and ratings", "Engine officers and ratings", "Crew placement and coordination"],
+    href: "/services/crewing",
+  },
+  {
+    number: "17",
+    title: "Ship Chartering Services",
+    description:
+      "Vessel chartering solutions to support marine transportation, offshore operations and specialized maritime requirements.",
+    category: "Marine Services",
+    scope: ["Vessel chartering", "Offshore support vessels", "Marine transportation", "Vessel sourcing and coordination"],
+    href: "/services/ship-chartering",
+  },
+  {
+    number: "18",
+    title: "Ship Management Services",
+    description:
+      "Vessel management support covering operational coordination, maintenance oversight and marine compliance requirements.",
+    category: "Marine Services",
+    scope: ["Technical management", "Vessel maintenance coordination", "Crew management", "Operational support"],
+    href: "/services/ship-management",
+  },
+  {
+    number: "19",
     title: "Manpower Supply Services",
     description:
-      "Manpower support for engineering, inspection and industrial operations.",
+      "Technical workforce support for inspection, engineering, maintenance and industrial operations.",
     category: "Workforce Solutions",
+    scope: ["NDT technicians", "Inspection personnel", "Engineering personnel", "Technical manpower"],
     href: "/services/manpower-supply",
   },
+  {
+    number: "20",
+    title: "Maintenance & Repair Services",
+    description:
+      "Maintenance and repair support for industrial equipment, machinery, systems and facilities.",
+    category: "Maintenance",
+    scope: ["Preventive maintenance", "Corrective maintenance", "Equipment repairs", "Technical support"],
+    href: "/services/maintenance-repair",
+  },
+  {
+    number: "21",
+    title: "Electrical Services",
+    description:
+      "Electrical engineering, installation and maintenance support for industrial facilities and equipment.",
+    category: "Engineering",
+    scope: ["Electrical installation", "Electrical maintenance", "Fault diagnosis", "Electrical system support"],
+    href: "/services/electrical",
+  },
+  {
+    number: "22",
+    title: "Instrumentation Services",
+    description:
+      "Technical support for industrial instrumentation, measurement devices and process control systems.",
+    category: "Technical Services",
+    scope: ["Instrument installation", "Calibration support", "Instrument maintenance", "Control system support"],
+    href: "/services/instrumentation",
+  },
+  {
+    number: "23",
+    title: "Fabric Maintenance Services",
+    description:
+      "Maintenance solutions for protecting and preserving industrial structures, equipment and facility surfaces.",
+    category: "Maintenance",
+    scope: ["Surface preparation", "Protective coating", "Corrosion protection", "Structural maintenance"],
+    href: "/services/fabric-maintenance",
+  },
+  {
+    number: "24",
+    title: "Mechanical Services",
+    description:
+      "Mechanical engineering and technical support for industrial equipment, machinery and operational facilities.",
+    category: "Engineering",
+    scope: ["Mechanical installation", "Equipment maintenance", "Mechanical repairs", "Equipment servicing"],
+    href: "/services/mechanical",
+  },
 ];
+
 
 export default function ServicesPage() {
   return (
@@ -250,31 +356,47 @@ export default function ServicesPage() {
               <ScrollReveal key={service.number}>
                 <Link
                   href={service.href}
-                  className="group block h-full border border-white/10 bg-[#0d2034] p-8 transition duration-300 hover:-translate-y-1 hover:border-blue-500/60"
+                  className="group flex h-full flex-col border border-white/10 bg-[#0d2034] p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-500/60 hover:bg-[#10263e]"
                 >
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-center justify-between gap-3">
                     <span className="text-sm font-semibold text-blue-400">
                       {service.number}
                     </span>
-
                     <span className="border border-white/10 px-3 py-2 text-[10px] uppercase tracking-wider text-slate-400">
                       {service.category}
                     </span>
                   </div>
 
-                  <h3 className="mt-9 text-xl font-bold leading-snug transition group-hover:text-blue-400">
+                  <h3 className="mt-7 text-xl font-bold leading-snug transition group-hover:text-blue-400">
                     {service.title}
                   </h3>
 
-                  <p className="mt-5 text-sm leading-7 text-slate-400">
+                  <p className="mt-4 text-sm leading-7 text-slate-400">
                     {service.description}
                   </p>
 
-                  <div className="mt-9 flex items-center justify-between border-t border-white/10 pt-6">
-                    <span className="text-xs uppercase tracking-wider text-slate-500">
-                      Kaotheem Energy Services
-                    </span>
+                  <div className="mt-7">
+                    <p className="mb-4 text-xs font-semibold uppercase tracking-[0.15em] text-slate-300">
+                      Service Scope
+                    </p>
 
+                    <ul className="space-y-3">
+                      {service.scope.map((item) => (
+                        <li
+                          key={item}
+                          className="flex items-start gap-3 text-sm text-slate-400"
+                        >
+                          <span className="mt-1 text-blue-400">✓</span>
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div className="mt-auto flex items-center justify-between border-t border-white/10 pt-6 mt-8">
+                    <span className="text-xs font-medium uppercase tracking-wider text-slate-500">
+                      Explore Service
+                    </span>
                     <span className="text-lg text-blue-400 transition group-hover:translate-x-1">
                       →
                     </span>
