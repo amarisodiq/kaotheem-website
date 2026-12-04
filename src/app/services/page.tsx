@@ -4,22 +4,21 @@ import Link from "next/link";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export const metadata: Metadata = {
-  title: "NDT, Inspection & Engineering Services in Nigeria",
+  title: "NDT & Inspection Services in Nigeria | Kaotheem",
   description:
-    "Explore Kaotheem Energy Services Ltd's conventional and advanced NDT, asset integrity, rope access, mechanical, electrical, instrumentation and specialized engineering services in Nigeria.",
+    "Kaotheem Energy Services Ltd provides conventional and advanced non-destructive testing (NDT), asset integrity, rope access, marine inspection and engineering services in Nigeria.",
   alternates: {
     canonical: "/services",
   },
   openGraph: {
-    title: "NDT, Inspection & Engineering Services | Kaotheem",
+    title: "NDT & Inspection Services in Nigeria | Kaotheem",
     description:
-      "Discover Kaotheem's non-destructive testing, inspection, asset integrity and engineering capabilities in Nigeria.",
+      "Explore Kaotheem's non-destructive testing, advanced inspection, asset integrity, marine and engineering services in Nigeria.",
     url: "/services",
     siteName: "Kaotheem Energy Services Ltd",
     type: "website",
   },
 };
-
 
 const services = [
   {
@@ -28,7 +27,15 @@ const services = [
     description:
       "Non-destructive testing methods for examining materials, welds and industrial components without damaging their intended function.",
     category: "Inspection & Testing",
-    scope: ["Visual Testing (VT)", "Ultrasonic Testing (UT)", "Magnetic Particle Testing (MT)", "Liquid Penetrant Testing (PT)", "Radiographic Testing (RT)", "Eddy Current Testing (ET)", "PMI"],
+    scope: [
+      "Visual Testing (VT)",
+      "Ultrasonic Testing (UT)",
+      "Magnetic Particle Testing (MT)",
+      "Liquid Penetrant Testing (PT)",
+      "Radiographic Testing (RT)",
+      "Eddy Current Testing (ET)",
+      "Positive Material Identification (PMI)",
+    ],
     href: "/services/conventional-ndt",
   },
   {
@@ -37,7 +44,21 @@ const services = [
     description:
       "Specialized inspection techniques for evaluating welds, pipelines, structures and critical industrial components.",
     category: "Advanced Inspection",
-    scope: ["PAUT", "TOFD", "LRUT / GWUT", "PEC", "ACFM", "Digital Radiography", "MFL"],
+    scope: [
+      "Phased Array Ultrasonic Testing (PAUT)",
+      "Time of Flight Diffraction (TOFD)",
+      "Long Range Ultrasonic Testing (LRUT)",
+      "Guided Wave Ultrasonic Testing (GWUT)",
+      "Pulsed Eddy Current (PEC)",
+      "Alternating Current Field Measurement (ACFM)",
+      "Automated Ultrasonic Testing (AUT)",
+      "Digital Radiography (DR)",
+      "Internal Rotary Inspection System (IRIS)",
+      "Remote Field Testing (RFT)",
+      "Near Field Testing (NFT)",
+      "Magnetic Flux Leakage (MFL)",
+      "Short Range Ultrasonic Testing (SRUT)",
+    ],
     href: "/services/advanced-ndt",
   },
   {
@@ -46,7 +67,12 @@ const services = [
     description:
       "Inspection and engineering support for assessing asset condition, identifying deterioration and supporting integrity management.",
     category: "Asset Integrity",
-    scope: ["Asset condition assessment", "Corrosion monitoring", "Risk-based inspection support", "Fitness-for-service assessment"],
+    scope: [
+      "Asset condition assessment",
+      "Corrosion monitoring",
+      "Risk-based inspection support",
+      "Fitness-for-service assessment",
+    ],
     href: "/services/asset-integrity",
   },
   {
@@ -55,7 +81,12 @@ const services = [
     description:
       "Specialized access solutions for inspection and maintenance activities in elevated and difficult-to-reach industrial locations.",
     category: "Specialized Services",
-    scope: ["Industrial rope access", "Elevated structure access", "Offshore access support", "Inspection access"],
+    scope: [
+      "Industrial rope access",
+      "Elevated structure access",
+      "Offshore access support",
+      "Inspection access",
+    ],
     href: "/services/rope-access",
   },
   {
@@ -64,7 +95,12 @@ const services = [
     description:
       "Engineering coordination and procurement support for industrial projects, equipment and operational requirements.",
     category: "Project Support",
-    scope: ["Engineering support", "Technical procurement", "Equipment sourcing", "Material coordination"],
+    scope: [
+      "Engineering support",
+      "Technical procurement",
+      "Equipment sourcing",
+      "Material coordination",
+    ],
     href: "/services/engineering-procurement",
   },
   {
@@ -73,7 +109,12 @@ const services = [
     description:
       "Technical training and consultancy support for inspection, engineering and industrial operations.",
     category: "Professional Services",
-    scope: ["Technical training", "NDT consultancy", "Engineering consultancy", "Technical advisory"],
+    scope: [
+      "Technical training",
+      "NDT consultancy",
+      "Engineering consultancy",
+      "Technical advisory",
+    ],
     href: "/services/training-consultancy",
   },
   {
@@ -82,7 +123,12 @@ const services = [
     description:
       "Civil engineering and construction support for industrial infrastructure and development projects.",
     category: "Construction",
-    scope: ["Civil works", "Structural construction", "Foundation works", "Infrastructure support"],
+    scope: [
+      "Civil works",
+      "Structural construction",
+      "Foundation works",
+      "Infrastructure support",
+    ],
     href: "/services/civil-construction",
   },
   {
@@ -91,7 +137,12 @@ const services = [
     description:
       "Inspection and assessment of offshore helidecks and associated facilities.",
     category: "Inspection",
-    scope: ["Helideck condition inspection", "Structural assessment", "Safety equipment inspection", "Inspection reporting"],
+    scope: [
+      "Helideck condition inspection",
+      "Structural assessment",
+      "Safety equipment inspection",
+      "Inspection reporting",
+    ],
     href: "/services/helideck-inspection",
   },
   {
@@ -100,7 +151,12 @@ const services = [
     description:
       "Inspection and condition assessment of industrial storage tanks to help identify corrosion, defects and structural deterioration.",
     category: "Inspection",
-    scope: ["Storage tank inspection", "Corrosion assessment", "Weld inspection", "Leak detection"],
+    scope: [
+      "Storage tank inspection",
+      "Corrosion assessment",
+      "Weld inspection",
+      "Leak detection",
+    ],
     href: "/services/tank-inspection",
   },
   {
@@ -109,7 +165,12 @@ const services = [
     description:
       "Tank cleaning and sludge removal support for industrial storage facilities and hydrocarbon storage operations.",
     category: "Industrial Services",
-    scope: ["Tank cleaning", "Sludge removal", "Tank preparation", "Waste handling"],
+    scope: [
+      "Tank cleaning",
+      "Sludge removal",
+      "Tank preparation",
+      "Waste handling",
+    ],
     href: "/services/tank-cleaning",
   },
   {
@@ -118,7 +179,12 @@ const services = [
     description:
       "Inspection services for marine vessels, offshore structures and industrial steel structures.",
     category: "Marine & Structural",
-    scope: ["Hull condition inspection", "Structural inspection", "Corrosion assessment", "NDT support"],
+    scope: [
+      "Hull condition inspection",
+      "Structural inspection",
+      "Corrosion assessment",
+      "NDT support",
+    ],
     href: "/services/hull-structural-inspection",
   },
   {
@@ -127,7 +193,12 @@ const services = [
     description:
       "Marine hull cleaning services to remove accumulated marine growth and fouling from vessel surfaces.",
     category: "Marine Services",
-    scope: ["Underwater hull cleaning", "Marine growth removal", "Hull surface cleaning", "Propeller cleaning"],
+    scope: [
+      "Underwater hull cleaning",
+      "Marine growth removal",
+      "Hull surface cleaning",
+      "Propeller cleaning",
+    ],
     href: "/services/hull-cleaning",
   },
   {
@@ -136,7 +207,12 @@ const services = [
     description:
       "Supply of non-destructive testing consumables and inspection materials for industrial inspection operations.",
     category: "Products & Supply",
-    scope: ["Magnetic particle testing materials", "Penetrant testing materials", "Inspection accessories", "NDT supplies"],
+    scope: [
+      "Magnetic particle testing materials",
+      "Penetrant testing materials",
+      "Inspection accessories",
+      "NDT supplies",
+    ],
     href: "/services/ndt-consumables",
   },
   {
@@ -145,7 +221,12 @@ const services = [
     description:
       "Engineering support and digital solutions designed to address technical and operational requirements.",
     category: "Digital Solutions",
-    scope: ["Engineering solutions", "Custom software", "Technical data management", "Digital workflow support"],
+    scope: [
+      "Engineering solutions",
+      "Custom software",
+      "Technical data management",
+      "Digital workflow support",
+    ],
     href: "/services/software-solutions",
   },
   {
@@ -154,7 +235,12 @@ const services = [
     description:
       "Equipment supply and rental support for non-destructive testing, inspection and industrial operations.",
     category: "Equipment & Supply",
-    scope: ["NDT equipment rental", "Inspection equipment sales", "Equipment sourcing", "Technical support"],
+    scope: [
+      "NDT equipment rental",
+      "Inspection equipment sales",
+      "Equipment sourcing",
+      "Technical support",
+    ],
     href: "/services/equipment-hiring-sales",
   },
   {
@@ -163,7 +249,12 @@ const services = [
     description:
       "Provision of qualified maritime personnel to support vessel operations, offshore activities and marine workforce requirements.",
     category: "Marine Services",
-    scope: ["Marine crew recruitment", "Deck officers and ratings", "Engine officers and ratings", "Crew placement and coordination"],
+    scope: [
+      "Marine crew recruitment",
+      "Deck officers and ratings",
+      "Engine officers and ratings",
+      "Crew placement and coordination",
+    ],
     href: "/services/crewing",
   },
   {
@@ -172,7 +263,12 @@ const services = [
     description:
       "Vessel chartering solutions to support marine transportation, offshore operations and specialized maritime requirements.",
     category: "Marine Services",
-    scope: ["Vessel chartering", "Offshore support vessels", "Marine transportation", "Vessel sourcing and coordination"],
+    scope: [
+      "Vessel chartering",
+      "Offshore support vessels",
+      "Marine transportation",
+      "Vessel sourcing and coordination",
+    ],
     href: "/services/ship-chartering",
   },
   {
@@ -181,7 +277,12 @@ const services = [
     description:
       "Vessel management support covering operational coordination, maintenance oversight and marine compliance requirements.",
     category: "Marine Services",
-    scope: ["Technical management", "Vessel maintenance coordination", "Crew management", "Operational support"],
+    scope: [
+      "Technical management",
+      "Vessel maintenance coordination",
+      "Crew management",
+      "Operational support",
+    ],
     href: "/services/ship-management",
   },
   {
@@ -190,7 +291,12 @@ const services = [
     description:
       "Technical workforce support for inspection, engineering, maintenance and industrial operations.",
     category: "Workforce Solutions",
-    scope: ["NDT technicians", "Inspection personnel", "Engineering personnel", "Technical manpower"],
+    scope: [
+      "NDT technicians",
+      "Inspection personnel",
+      "Engineering personnel",
+      "Technical manpower",
+    ],
     href: "/services/manpower-supply",
   },
   {
@@ -199,7 +305,12 @@ const services = [
     description:
       "Maintenance and repair support for industrial equipment, machinery, systems and facilities.",
     category: "Maintenance",
-    scope: ["Preventive maintenance", "Corrective maintenance", "Equipment repairs", "Technical support"],
+    scope: [
+      "Preventive maintenance",
+      "Corrective maintenance",
+      "Equipment repairs",
+      "Technical support",
+    ],
     href: "/services/maintenance-repair",
   },
   {
@@ -208,7 +319,12 @@ const services = [
     description:
       "Electrical engineering, installation and maintenance support for industrial facilities and equipment.",
     category: "Engineering",
-    scope: ["Electrical installation", "Electrical maintenance", "Fault diagnosis", "Electrical system support"],
+    scope: [
+      "Electrical installation",
+      "Electrical maintenance",
+      "Fault diagnosis",
+      "Electrical system support",
+    ],
     href: "/services/electrical",
   },
   {
@@ -217,7 +333,12 @@ const services = [
     description:
       "Technical support for industrial instrumentation, measurement devices and process control systems.",
     category: "Technical Services",
-    scope: ["Instrument installation", "Calibration support", "Instrument maintenance", "Control system support"],
+    scope: [
+      "Instrument installation",
+      "Calibration support",
+      "Instrument maintenance",
+      "Control system support",
+    ],
     href: "/services/instrumentation",
   },
   {
@@ -226,7 +347,12 @@ const services = [
     description:
       "Maintenance solutions for protecting and preserving industrial structures, equipment and facility surfaces.",
     category: "Maintenance",
-    scope: ["Surface preparation", "Protective coating", "Corrosion protection", "Structural maintenance"],
+    scope: [
+      "Surface preparation",
+      "Protective coating",
+      "Corrosion protection",
+      "Structural maintenance",
+    ],
     href: "/services/fabric-maintenance",
   },
   {
@@ -235,11 +361,15 @@ const services = [
     description:
       "Mechanical engineering and technical support for industrial equipment, machinery and operational facilities.",
     category: "Engineering",
-    scope: ["Mechanical installation", "Equipment maintenance", "Mechanical repairs", "Equipment servicing"],
+    scope: [
+      "Mechanical installation",
+      "Equipment maintenance",
+      "Mechanical repairs",
+      "Equipment servicing",
+    ],
     href: "/services/mechanical",
   },
 ];
-
 
 export default function ServicesPage() {
   return (
@@ -271,16 +401,17 @@ export default function ServicesPage() {
             </div>
 
             <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-6xl lg:text-7xl">
-              Engineering, Inspection &
+              Non-Destructive Testing &
               <span className="mt-2 block text-blue-400">
-                Technical Solutions.
+                Inspection Services in Nigeria.
               </span>
             </h1>
 
-            <p className="mt-8 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
-              Delivering non-destructive testing, asset integrity, inspection
-              and specialized engineering solutions for demanding industrial
-              environments.
+            <p className="mt-8 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
+              Kaotheem Energy Services Ltd provides conventional and advanced
+              non-destructive testing (NDT), asset integrity, industrial
+              inspection and specialized engineering services for the oil and
+              gas, marine and industrial sectors in Nigeria.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">
@@ -338,14 +469,17 @@ export default function ServicesPage() {
               </p>
 
               <h2 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
-                Our Services.
-                <span className="block text-blue-400">Our Capabilities.</span>
+                Inspection &
+                <span className="block text-blue-400">
+                  Engineering Solutions for Industry
+                </span>
               </h2>
 
-              <p className="mt-6 leading-8 text-slate-400">
-                Our service portfolio covers inspection, non-destructive
-                testing, engineering, maintenance and technical support for
-                industrial operations.
+              <p className="mt-7 text-base leading-8 text-slate-400">
+                Our services support the inspection, maintenance and integrity
+                of industrial assets. We deliver non-destructive testing,
+                advanced inspection, marine services and specialized engineering
+                solutions for clients across Nigeria.
               </p>
             </div>
           </ScrollReveal>
@@ -393,7 +527,7 @@ export default function ServicesPage() {
                     </ul>
                   </div>
 
-                  <div className="mt-auto flex items-center justify-between border-t border-white/10 pt-6 mt-8">
+                  <div className="mt-auto flex items-center justify-between border-t border-white/10 pt-6">
                     <span className="text-xs font-medium uppercase tracking-wider text-slate-500">
                       Explore Service
                     </span>
@@ -450,15 +584,18 @@ export default function ServicesPage() {
               </p>
 
               <h2 className="mt-6 text-4xl font-bold leading-tight sm:text-5xl">
-                Conventional &
-                <span className="block text-blue-400">Advanced NDT.</span>
+                Conventional & Advanced
+                <span className="block text-blue-400">
+                  Non-Destructive Testing (NDT).
+                </span>
               </h2>
 
               <p className="mt-7 leading-8 text-slate-400">
-                Non-destructive testing helps assess material and component
-                condition without compromising their intended use. Our NDT
-                service portfolio includes conventional and advanced inspection
-                methods.
+                We provide non-destructive testing (NDT) services to help assess
+                material condition, identify defects and evaluate the integrity
+                of industrial assets without causing damage. Our inspection
+                methods support quality control, maintenance and asset integrity
+                across industrial operations.
               </p>
 
               <div className="mt-9 space-y-5">
@@ -466,9 +603,10 @@ export default function ServicesPage() {
                   <h3 className="font-semibold">Conventional NDT</h3>
 
                   <p className="mt-2 text-sm leading-7 text-slate-400">
-                    Visual Testing, Ultrasonic Testing, Eddy Current, Magnetic
-                    Particle Testing, Penetrant Testing, Shear Wave Ultrasonic
-                    Testing and PMI.
+                    Visual Testing (VT), Ultrasonic Testing (UT), Eddy Current
+                    Testing (ET), Magnetic Particle Testing (MT), Liquid
+                    Penetrant Testing (PT), Radiographic Testing (RT) and
+                    Positive Material Identification (PMI).
                   </p>
                 </div>
 
