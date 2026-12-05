@@ -5,9 +5,9 @@ import ProductCatalogue from "@/components/products/ProductCatalogue";
 import { productGroups } from "@/data/products";
 
 export const metadata: Metadata = {
-  title: "FLUXO NDT Products & Consumables in Nigeria",
+  title: "FLUXO NDT Products & Consumables in Nigeria and Sub-Saharan Africa | Kaotheem",
   description:
-    "Explore FLUXO magnetic particle inspection, dye penetrant testing, ultrasonic testing consumables, developers, cleaners and inspection products available through Kaotheem Energy Services Ltd in Nigeria.",
+    "Explore FLUXO magnetic particle inspection, dye penetrant testing, ultrasonic testing consumables, developers, cleaners and inspection products available through Kaotheem Energy Services Ltd in Nigeria and Sub-Saharan Africa.",
   alternates: {
     canonical: "/products",
   },
@@ -147,7 +147,7 @@ export default function ProductsPage() {
                   including the trusted{" "}
                   <span className="font-semibold text-[#071321]">FLUXO®</span>{" "}
                   range of magnetic particle inspection and penetrant testing
-                  consumables for customers across Nigeria. Through this
+                  consumables for customers across Nigeria and Sub-Saharan Africa. Through this
                   distributor relationship, we support the supply of quality NDT
                   products for inspection professionals, industrial operators,
                   and oil and gas companies. Product enquiries and supply

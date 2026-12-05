@@ -1,19 +1,18 @@
-
 import Image from "next/image";
 import type { Metadata } from "next";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export const metadata: Metadata = {
-  title: "Advanced NDT Services in Nigeria",
+  title: "Advanced NDT Services in Nigeria and Sub-Saharan Africa | Kaotheem",
   description:
-    "Explore Kaotheem Energy Services advanced non-destructive testing capabilities including PAUT, TOFD, PEC, LRUT, ACFM, AUT, IRIS and other specialized inspection methods.",
+  "Kaotheem Energy Services provides advanced NDT inspection in Nigeria, including PAUT, TOFD, PEC, ACFM, LRUT, AUT and tube inspection for industrial assets, pipelines and welds.",
   alternates: {
     canonical: "/services/advanced-ndt",
   },
   openGraph: {
-    title: "Advanced NDT Services | Kaotheem Energy Services",
+    title: "Advanced NDT Services in Nigeria | Kaotheem",
     description:
-      "Advanced non-destructive testing and specialized industrial inspection capabilities in Nigeria.",
+      "Explore advanced non-destructive testing and specialized industrial inspection services by Kaotheem Energy Services Ltd.",
     url: "/services/advanced-ndt",
     siteName: "Kaotheem Energy Services Ltd",
     type: "website",
@@ -26,78 +25,127 @@ const methods = [
     title: "Long Range Ultrasonic Testing",
     description:
       "Ultrasonic screening used to examine extended sections of suitable pipework from a single inspection location.",
+    inspectionFocus: ["Corrosion", "Wall loss", "Changes in pipe condition"],
   },
   {
-    code: "GWUT",
-    title: "Guided Wave Ultrasonic Testing",
+    code: "GWUT / CUPS",
+    title: "Guided Wave Ultrasonic Testing / Corrosion Under Pipe Supports",
     description:
       "Guided wave technology used to screen suitable structures and piping for changes that may indicate corrosion or other defects.",
+    inspectionFocus: [
+      "Corrosion",
+      "Wall loss",
+      "Changes in piping and structures",
+    ],
   },
   {
     code: "PAUT",
     title: "Phased Array Ultrasonic Testing",
     description:
       "An advanced ultrasonic technique using multiple elements and controlled beam angles to examine welds and components.",
+    inspectionFocus: ["Weld flaws", "Lack of fusion", "Incomplete penetration"],
   },
   {
-    code: "PECT",
+    code: "PEC",
     title: "Pulsed Eddy Current Testing",
     description:
       "An electromagnetic inspection technique used to assess corrosion and wall loss in suitable ferromagnetic structures, including through insulation.",
+    inspectionFocus: [
+      "Corrosion beneath insulation",
+      "Wall loss",
+      "Changes in material thickness",
+    ],
   },
   {
     code: "ACFM",
     title: "Alternating Current Field Measurement",
     description:
       "An electromagnetic inspection method used to detect and size surface-breaking cracks in suitable conductive materials.",
+    inspectionFocus: [
+      "Surface-breaking cracks",
+      "Crack length",
+      "Crack depth estimation",
+    ],
   },
   {
     code: "TOFD",
     title: "Time of Flight Diffraction",
     description:
       "An ultrasonic technique that uses diffracted signals to detect and size weld discontinuities.",
+    inspectionFocus: [
+      "Weld discontinuities",
+      "Flaw height sizing",
+      "Weld integrity assessment",
+    ],
   },
   {
     code: "AUT",
     title: "Automated Ultrasonic Testing",
     description:
       "Automated ultrasonic inspection used to collect and record inspection data consistently across defined examination areas.",
+    inspectionFocus: [
+      "Weld discontinuities",
+      "Inspection data mapping",
+      "Weld examination coverage",
+    ],
   },
   {
     code: "DRT",
     title: "Digital Radiographic Testing",
     description:
       "Radiographic examination using digital imaging technology to assess internal features and discontinuities in suitable components.",
+    inspectionFocus: [
+      "Internal discontinuities",
+      "Porosity",
+      "Slag inclusions",
+    ],
   },
   {
     code: "IRIS",
     title: "Internal Rotary Inspection System",
     description:
       "An ultrasonic tube inspection technique used to assess tube wall condition and identify internal or external wall loss.",
+    inspectionFocus: [
+      "Internal tube wall loss",
+      "External tube wall loss",
+      "Tube wall thickness",
+    ],
   },
   {
     code: "RFT",
     title: "Remote Field Testing",
     description:
       "An electromagnetic inspection technique commonly applied to the examination of suitable ferromagnetic tubes.",
+    inspectionFocus: ["Tube wall loss", "Corrosion", "Pitting"],
   },
   {
     code: "NFT",
     title: "Near Field Testing",
     description:
       "An electromagnetic tube inspection technique used to assess localized conditions in suitable heat exchanger tubing.",
+    inspectionFocus: [
+      "Localized tube wall changes",
+      "Conditions near tube supports",
+      "Tube degradation",
+    ],
   },
   {
     code: "MFL",
     title: "Magnetic Flux Leakage",
     description:
       "A magnetic inspection technique used to identify metal loss and discontinuities in suitable ferromagnetic materials.",
+    inspectionFocus: ["Metal loss", "Corrosion", "Pitting"],
   },
   {
     code: "SRUT",
     title: "Short Range Ultrasonic Testing",
     description:
       "Ultrasonic screening used to examine selected areas of structures and components where access or geometry may limit conventional inspection.",
+    inspectionFocus: [
+      "Corrosion",
+      "Wall loss",
+      "Localized material deterioration",
+    ],
   },
 ];
 
@@ -129,14 +177,17 @@ export default function AdvancedNDTPage() {
               </div>
 
               <h1 className="text-5xl font-bold leading-tight sm:text-6xl lg:text-7xl">
-                Advanced
-                <span className="block text-blue-400">NDT Services.</span>
+                Advanced Non-Destructive
+                <span className="block text-blue-400">
+                  Testing (NDT) Services.
+                </span>
               </h1>
 
               <p className="mt-8 max-w-2xl text-lg leading-8 text-slate-300">
-                Specialized inspection technologies for evaluating critical
-                industrial assets, detecting discontinuities and supporting
-                informed maintenance decisions.
+                Kaotheem Energy Services provides advanced NDT solutions for
+                inspecting critical industrial assets, evaluating material
+                conditions and identifying defects that may not be detected
+                through conventional inspection methods.
               </p>
 
               <div className="mt-10 flex flex-wrap gap-4">
@@ -169,20 +220,22 @@ export default function AdvancedNDTPage() {
               </p>
 
               <h2 className="mt-5 text-3xl font-bold leading-tight sm:text-4xl">
-                Specialized Technologies for Critical Assets.
+                Advanced Inspection for Complex Industrial Assets.
               </h2>
 
               <p className="mt-7 leading-8 text-slate-400">
                 Advanced Non-Destructive Testing uses specialized inspection
                 techniques to examine materials, welds, pipelines, tubes and
-                other industrial components.
+                other industrial components. These methods help assess
+                conditions that may require more specialized inspection
+                approaches.
               </p>
 
               <p className="mt-5 leading-8 text-slate-400">
-                These methods can support the evaluation of complex
-                components, corrosion monitoring, weld examination and
-                condition assessment where the inspection objective requires
-                specialized techniques.
+                Depending on the inspection method and application, advanced NDT
+                can support corrosion assessment, wall-thickness evaluation,
+                weld examination and the inspection of components that are
+                difficult to access using conventional techniques.
               </p>
 
               <a
@@ -197,8 +250,8 @@ export default function AdvancedNDTPage() {
           <ScrollReveal direction="right">
             <div className="relative aspect-[4/3] overflow-hidden border border-white/10">
               <Image
-                src="/images/pipeline-field-testing.jpeg"
-                alt="Industrial pipeline inspection"
+                src="/images/long-range-ultrasonic-testing-2.jpg"
+                alt="Industrial pipeline inspection using long range ultrasonic testing"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
@@ -223,8 +276,11 @@ export default function AdvancedNDTPage() {
               </h2>
 
               <p className="mt-6 leading-8 text-slate-400">
-                Our company profile identifies the following advanced
-                inspection methods within our service capabilities.
+                Our advanced NDT methods support the inspection of welds,
+                pipelines, storage tanks, heat exchanger tubes and other
+                critical industrial components. Each technique is selected
+                according to the material, component geometry, access conditions
+                and inspection objective.
               </p>
             </div>
           </ScrollReveal>
@@ -243,13 +299,29 @@ export default function AdvancedNDTPage() {
                     </span>
                   </div>
 
-                  <h3 className="mt-9 text-xl font-bold">
-                    {method.title}
-                  </h3>
+                  <h3 className="mt-9 text-xl font-bold">{method.title}</h3>
 
                   <p className="mt-5 text-sm leading-7 text-slate-400">
                     {method.description}
                   </p>
+
+                  <div className="mt-6">
+                    <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-300">
+                      Inspection Focus
+                    </h4>
+
+                    <ul className="mt-4 space-y-2">
+                      {method.inspectionFocus.map((item) => (
+                        <li
+                          key={item}
+                          className="flex items-start gap-3 text-sm text-slate-400"
+                        >
+                          <span className="text-blue-400">✓</span>
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
 
                   <div className="mt-8 border-t border-white/10 pt-5">
                     <a
@@ -276,19 +348,15 @@ export default function AdvancedNDTPage() {
               </p>
 
               <h2 className="mt-5 text-3xl font-bold leading-tight sm:text-4xl">
-                Inspection for Demanding Industrial Environments.
+                Advanced NDT Inspection for Critical Industrial Assets.
               </h2>
 
               <p className="mt-6 leading-8 text-slate-400">
-                Advanced NDT methods can be selected for suitable inspection
-                applications based on component design, material, access
-                conditions and the examination requirements.
-              </p>
-
-              <p className="mt-5 leading-8 text-slate-400">
-                The inspection technique and procedure should be determined
-                by qualified personnel in line with the applicable codes,
-                standards and project specifications.
+                Our advanced NDT methods support the inspection of pipelines,
+                welds, storage tanks, heat exchanger tubes and offshore
+                structures. Inspection techniques are selected according to the
+                material, component geometry, access conditions and inspection
+                requirements.
               </p>
 
               <a
@@ -318,6 +386,7 @@ export default function AdvancedNDTPage() {
                     <span className="text-xs font-semibold text-blue-400">
                       0{index + 1}
                     </span>
+
                     <h3 className="mt-3 text-sm font-semibold text-white">
                       {item}
                     </h3>
@@ -329,32 +398,64 @@ export default function AdvancedNDTPage() {
         </div>
       </section>
 
-      {/* Conventional NDT Link */}
+      {/* RELATED SERVICES */}
       <section className="bg-[#071321]">
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-10">
           <ScrollReveal>
-            <div className="flex flex-col justify-between gap-8 border border-white/10 bg-[#0d2034] p-8 md:flex-row md:items-center md:p-12">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-400">
-                  Explore More
-                </p>
+            <div className="mb-12 max-w-2xl">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-400">
+                Related Services
+              </p>
 
-                <h2 className="mt-4 text-2xl font-bold sm:text-3xl">
-                  Explore Our Conventional NDT Services.
-                </h2>
+              <h2 className="mt-4 text-3xl font-bold sm:text-4xl">
+                Explore More Inspection Solutions.
+              </h2>
 
-                <p className="mt-4 max-w-xl text-sm leading-7 text-slate-400">
-                  Discover our conventional inspection and testing methods
-                  for industrial materials and components.
-                </p>
-              </div>
+              <p className="mt-4 leading-8 text-slate-400">
+                Explore other inspection and asset integrity services offered by
+                Kaotheem Energy Services.
+              </p>
+            </div>
 
-              <a
-                href="/services/conventional-ndt"
-                className="inline-flex shrink-0 items-center justify-center bg-blue-600 px-7 py-4 text-sm font-semibold transition hover:bg-blue-500"
-              >
-                Conventional NDT →
-              </a>
+            <div className="grid gap-5 md:grid-cols-3">
+              {[
+                {
+                  title: "Conventional NDT Services",
+                  description:
+                    "Conventional inspection methods for examining welds, materials and industrial components.",
+                  href: "/services/conventional-ndt",
+                },
+                {
+                  title: "Asset Integrity Services",
+                  description:
+                    "Inspection and engineering support for assessing industrial asset condition.",
+                  href: "/services/asset-integrity",
+                },
+                {
+                  title: "Tank Inspection Services",
+                  description:
+                    "Inspection and condition assessment of industrial storage tanks.",
+                  href: "/services/tank-inspection",
+                },
+              ].map((service) => (
+                <a
+                  key={service.title}
+                  href={service.href}
+                  className="group border border-white/10 bg-[#0d2034] p-7 transition hover:-translate-y-1 hover:border-blue-500/60"
+                >
+                  <h3 className="text-xl font-bold transition group-hover:text-blue-400">
+                    {service.title}
+                  </h3>
+
+                  <p className="mt-4 text-sm leading-7 text-slate-400">
+                    {service.description}
+                  </p>
+
+                  <span className="mt-7 inline-block text-sm font-semibold text-blue-400">
+                    Explore Service →
+                  </span>
+                </a>
+              ))}
             </div>
           </ScrollReveal>
         </div>
