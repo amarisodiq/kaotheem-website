@@ -1,22 +1,50 @@
-
 import type { Metadata } from "next";
 import ServiceDetailLayout from "@/components/services/ServiceDetailLayout";
 
 export const metadata: Metadata = {
-  title: "Asset Integrity & Inspection Services in Nigeria",
+  title: "Asset Integrity Services in Nigeria | Kaotheem",
   description:
-    "Kaotheem Energy Services provides asset integrity and inspection solutions for oil and gas, marine, petrochemical, power and industrial facilities.",
+    "Kaotheem Energy Services provides asset integrity inspection, condition assessment and conventional and advanced NDT services for oil and gas, marine and industrial facilities in Nigeria.",
   alternates: {
     canonical: "/services/asset-integrity",
   },
   openGraph: {
-    title: "Asset Integrity & Inspection | Kaotheem Energy Services",
+    title: "Asset Integrity Services in Nigeria | Kaotheem",
     description:
-      "Inspection and asset integrity solutions for industrial facilities and critical equipment.",
+      "Explore asset integrity inspection, condition assessment and non-destructive testing services by Kaotheem Energy Services Ltd.",
     url: "/services/asset-integrity",
+    siteName: "Kaotheem Energy Services Ltd",
     type: "website",
   },
 };
+
+const faqs = [
+  {
+    question: "What is asset integrity inspection?",
+    answer:
+      "Asset integrity inspection involves examining industrial equipment, structures and facilities to assess their condition, identify defects and support safe and reliable operations.",
+  },
+  {
+    question: "Which industries does Kaotheem support?",
+    answer:
+      "Kaotheem Energy Services supports clients in the oil and gas, marine, petrochemical, power generation and wider industrial sectors.",
+  },
+  {
+    question: "What NDT methods are used for asset integrity inspection?",
+    answer:
+      "Depending on the inspection requirements, conventional and advanced NDT methods may include UT, RT, MT, PT, ET, PAUT, TOFD, PEC, ACFM and other specialised techniques.",
+  },
+  {
+    question: "What equipment and structures can Kaotheem inspect?",
+    answer:
+      "Our inspection services cover pipelines, storage tanks, pressure vessels, structural steel and other industrial equipment.",
+  },
+  {
+    question: "How can I request an asset integrity inspection?",
+    answer:
+      "Contact Kaotheem Energy Services at info@kaotheem.com with your equipment details and inspection requirements to discuss your project.",
+  },
+];
 
 export default function AssetIntegrityPage() {
   return (
@@ -24,62 +52,62 @@ export default function AssetIntegrityPage() {
       eyebrow="Inspection & Asset Reliability"
       title="Asset Integrity"
       highlightedTitle="& Inspection Services"
-      description="Supporting the safety, reliability and operational performance of industrial assets through inspection and condition assessment solutions."
-      heroImage="/images/industrial-facility.jpeg"
+      description="Asset integrity inspection and condition assessment services supporting the safety, reliability and operational performance of industrial equipment and facilities."
+      heroImage="/images/services/ultrasonic-tank-inspection.webp"
       heroImageAlt="Industrial facility and equipment"
-      introEyebrow="Advanced Inspection Capabilities"
-      introTitle="Maintaining Asset Integrity Through Inspection."
+      introEyebrow="Asset Integrity & Inspection"
+      introTitle="Asset Integrity Inspection & Condition Assessment."
       introParagraphs={[
-        "Kaotheem Energy Services provides asset integrity and inspection solutions designed to support the safety, reliability and operational efficiency of industrial assets.",
-        "Through inspection technologies and condition assessment activities, we help clients identify defects, monitor asset condition, support equipment life management and maintain applicable regulatory requirements.",
-        "Our inspection approach can be tailored to the asset, operating environment and specific inspection requirements.",
+        "Asset integrity is essential to the safe and reliable operation of industrial equipment, structures and facilities. Kaotheem Energy Services provides asset integrity and inspection support for the oil and gas, marine and industrial sectors in Nigeria.",
+        "Our services combine conventional and advanced non-destructive testing (NDT) with inspection activities to help identify material discontinuities, assess equipment condition and provide information that supports maintenance planning.",
+        "We tailor inspection support to the type of asset, operating environment and specific requirements of each project, helping clients make informed decisions about equipment condition and operational reliability.",
       ]}
-      introImage="/images/industrial-tube-inspection.jpeg"
-      introImageAlt="Industrial tube inspection"
+      introImage="/images/services/asset-integrity-inspection.webp"
+      introImageAlt="Asset integrity inspection and non-destructive testing"
       capabilitiesEyebrow="Our Asset Integrity Capabilities"
-      capabilitiesTitle="Supporting the Reliability of Critical Assets."
-      capabilitiesDescription="Our asset integrity services bring together inspection and condition assessment activities to support informed maintenance and operational decisions."
+      capabilitiesTitle="Asset Integrity & Inspection Capabilities."
+      capabilitiesDescription="Explore our inspection and non-destructive testing capabilities for evaluating industrial assets and supporting equipment reliability."
       capabilities={[
         {
           number: "01",
           title: "Asset Condition Assessment",
           description:
-            "Inspection activities to help evaluate the condition of equipment, structures and industrial assets.",
+            "Inspection activities to evaluate the condition of industrial equipment, components and structures.",
         },
         {
           number: "02",
-          title: "Non-Destructive Testing",
+          title: "Conventional & Advanced NDT",
           description:
-            "Conventional and advanced NDT methods to support the examination of materials, components and structures.",
+            "Non-destructive testing using methods such as UT, MT, PT, RT, PAUT, TOFD and other applicable techniques.",
         },
         {
           number: "03",
-          title: "Defect Detection",
+          title: "Defect Detection & Evaluation",
           description:
-            "Inspection approaches designed to identify and assess discontinuities and potential defects.",
+            "Inspection to identify and evaluate discontinuities, corrosion-related indications and other material conditions.",
         },
         {
           number: "04",
-          title: "Condition Monitoring",
+          title: "Equipment Condition Monitoring",
           description:
-            "Inspection and monitoring activities that help track asset condition and support maintenance decisions.",
+            "Inspection activities that provide information about equipment condition and help support maintenance decisions.",
         },
         {
           number: "05",
-          title: "Equipment Life Assessment",
+          title: "Industrial Equipment Inspection",
           description:
-            "Inspection information that can help organisations evaluate equipment condition and plan maintenance.",
+            "Inspection support for equipment, pipelines, tanks, pressure vessels and other industrial assets.",
         },
         {
           number: "06",
-          title: "Inspection Support",
+          title: "Inspection & Maintenance Support",
           description:
-            "Inspection solutions that support operational reliability, safety and applicable compliance requirements.",
+            "NDT and inspection information to help organisations plan maintenance and support operational reliability.",
         },
       ]}
-      applicationsEyebrow="Inspection Applications"
-      applicationsTitle="Supporting Critical Industrial Environments."
-      applicationsDescription="Asset integrity and inspection activities can support facilities across different industrial sectors, depending on their equipment and inspection requirements."
+      applicationsEyebrow="Industries We Support"
+      applicationsTitle="Inspection Across Critical Industrial Sectors."
+      applicationsDescription="Our asset integrity and inspection services support equipment and facilities across key industries, based on their specific inspection requirements."
       applications={[
         "Oil & Gas",
         "Marine",
@@ -88,7 +116,7 @@ export default function AssetIntegrityPage() {
         "Industrial Facilities",
       ]}
       relatedTitle="Explore Our Inspection Services."
-      relatedDescription="Discover other non-destructive testing capabilities available within our inspection service areas."
+      relatedDescription="Learn more about the conventional and advanced non-destructive testing methods available through Kaotheem Energy Services."
       relatedLinks={[
         {
           title: "Conventional NDT",
@@ -104,7 +132,8 @@ export default function AssetIntegrityPage() {
         },
       ]}
       finalTitle="Need Asset Integrity & Inspection Support?"
-      finalDescription="Contact Kaotheem Energy Services to discuss your facility and inspection requirements."
+      finalDescription="Speak with Kaotheem Energy Services about your equipment, facility and non-destructive testing requirements."
+      faqs={faqs}
     />
   );
 }

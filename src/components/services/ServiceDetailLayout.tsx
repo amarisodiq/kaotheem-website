@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import Link from "next/link";
 import ScrollReveal from "@/components/ui/ScrollReveal";
@@ -34,6 +33,10 @@ type ServiceDetailLayoutProps = {
     description: string;
     href: string;
   }[];
+  faqs?: {
+    question: string;
+    answer: string;
+  }[];
   finalTitle: string;
   finalDescription: string;
 };
@@ -61,6 +64,7 @@ export default function ServiceDetailLayout({
   relatedTitle,
   relatedDescription,
   relatedLinks,
+  faqs = [],
   finalTitle,
   finalDescription,
 }: ServiceDetailLayoutProps) {
@@ -92,9 +96,7 @@ export default function ServiceDetailLayout({
 
               <h1 className="text-5xl font-bold leading-tight sm:text-6xl lg:text-7xl">
                 {title}
-                <span className="block text-blue-400">
-                  {highlightedTitle}
-                </span>
+                <span className="block text-blue-400">{highlightedTitle}</span>
               </h1>
 
               <p className="mt-8 max-w-2xl text-lg leading-8 text-slate-300">
@@ -102,12 +104,16 @@ export default function ServiceDetailLayout({
               </p>
 
               <div className="mt-10 flex flex-wrap gap-4">
-                <Link
-                  href="/contact"
+                <a
+                  href={`mailto:info@kaotheem.com?subject=${encodeURIComponent(
+                    `Service Enquiry - ${title} ${highlightedTitle}`,
+                  )}&body=${encodeURIComponent(
+                    `Hello Kaotheem Team,\n\nI would like to make an enquiry about your ${title} ${highlightedTitle} services.\n\nPlease provide more information about your services and how we can proceed.\n\nThank you.`,
+                  )}`}
                   className="bg-blue-600 px-7 py-4 text-sm font-semibold transition hover:bg-blue-500"
                 >
                   Request a Service →
-                </Link>
+                </a>
 
                 <Link
                   href="/services"
@@ -140,12 +146,16 @@ export default function ServiceDetailLayout({
                 </p>
               ))}
 
-              <Link
-                href="/contact"
+              <a
+                href={`mailto:info@kaotheem.com?subject=${encodeURIComponent(
+                  `Enquiry - ${title} ${highlightedTitle}`,
+                )}&body=${encodeURIComponent(
+                  `Hello Kaotheem Team,\n\nI would like to discuss my requirements regarding your ${title} ${highlightedTitle} services.\n\nPlease get back to me with more information.\n\nThank you.`,
+                )}`}
                 className="mt-9 inline-flex items-center gap-3 border-b border-blue-500 pb-3 text-sm font-semibold text-blue-400 transition hover:text-white"
               >
                 Discuss Your Requirements →
-              </Link>
+              </a>
             </div>
           </ScrollReveal>
 
@@ -197,12 +207,16 @@ export default function ServiceDetailLayout({
                   </p>
 
                   <div className="mt-8 border-t border-white/10 pt-5">
-                    <Link
-                      href="/contact"
+                    <a
+                      href={`mailto:info@kaotheem.com?subject=${encodeURIComponent(
+                        `Enquiry - ${item.title}`,
+                      )}&body=${encodeURIComponent(
+                        `Hello Kaotheem Team,\n\nI would like to make an enquiry about your ${item.title} services. Please provide more information.\n\nThank you.`,
+                      )}`}
                       className="text-sm font-semibold text-blue-400 transition group-hover:text-white"
                     >
                       Make an Enquiry →
-                    </Link>
+                    </a>
                   </div>
                 </article>
               </ScrollReveal>
@@ -228,12 +242,16 @@ export default function ServiceDetailLayout({
                 {applicationsDescription}
               </p>
 
-              <Link
-                href="/contact"
+              <a
+                href={`mailto:info@kaotheem.com?subject=${encodeURIComponent(
+                  `Enquiry - ${title} ${highlightedTitle}`,
+                )}&body=${encodeURIComponent(
+                  `Hello Kaotheem Team,\n\nI would like to speak with your team about your ${title} ${highlightedTitle} services.\n\nPlease contact me with more information.\n\nThank you.`,
+                )}`}
                 className="mt-9 inline-flex bg-blue-600 px-7 py-4 text-sm font-semibold transition hover:bg-blue-500"
               >
                 Speak With Our Team →
-              </Link>
+              </a>
             </div>
           </ScrollReveal>
 
@@ -259,6 +277,51 @@ export default function ServiceDetailLayout({
           </ScrollReveal>
         </div>
       </section>
+
+      {/* FREQUENTLY ASKED QUESTIONS */}
+      {faqs.length > 0 && (
+        <section className="border-y border-white/10 bg-[#0a1929]">
+          <div className="mx-auto max-w-7xl px-6 py-24 lg:px-10">
+            <ScrollReveal>
+              <div className="mb-12 max-w-3xl">
+                <p className="text-xs font-semibold uppercase tracking-[0.25em] text-blue-400">
+                  FAQs
+                </p>
+
+                <h2 className="mt-5 text-3xl font-bold leading-tight sm:text-4xl">
+                  Frequently Asked Question.
+                </h2>
+
+                <p className="mt-5 leading-8 text-slate-400">
+                  Find answers to common questions about our services,
+                  inspection methods and capabilities.
+                </p>
+              </div>
+            </ScrollReveal>
+
+            <div className="max-w-4xl space-y-4">
+              {faqs.map((faq) => (
+                <ScrollReveal key={faq.question}>
+                  <details className="group border border-white/10 bg-[#0d2034]">
+                    <summary className="flex cursor-pointer list-none items-center justify-between gap-6 p-6 font-semibold text-white">
+                      <span>{faq.question}</span>
+                      <span className="text-xl text-blue-400 transition-transform group-open:rotate-45">
+                        +
+                      </span>
+                    </summary>
+
+                    <div className="border-t border-white/10 px-6 py-5">
+                      <p className="text-sm leading-7 text-slate-400">
+                        {faq.answer}
+                      </p>
+                    </div>
+                  </details>
+                </ScrollReveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* RELATED SERVICES */}
       <section className="bg-[#071321]">
@@ -308,21 +371,23 @@ export default function ServiceDetailLayout({
       <section className="bg-blue-600">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 px-6 py-16 md:flex-row md:items-center lg:px-10">
           <div>
-            <h2 className="text-3xl font-bold sm:text-4xl">
-              {finalTitle}
-            </h2>
+            <h2 className="text-3xl font-bold sm:text-4xl">{finalTitle}</h2>
 
             <p className="mt-4 max-w-2xl leading-7 text-blue-100">
               {finalDescription}
             </p>
           </div>
 
-          <Link
-            href="/contact"
+          <a
+            href={`mailto:info@kaotheem.com?subject=${encodeURIComponent(
+              `Enquiry - ${title} ${highlightedTitle}`,
+            )}&body=${encodeURIComponent(
+              `Hello Kaotheem Team,\n\nI would like to make an enquiry about your ${title} ${highlightedTitle} services.\n\nPlease get in touch with me to discuss further.\n\nThank you.`,
+            )}`}
             className="inline-flex shrink-0 items-center justify-center bg-[#071321] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[#10243a]"
           >
             Contact Our Team →
-          </Link>
+          </a>
         </div>
       </section>
     </main>
