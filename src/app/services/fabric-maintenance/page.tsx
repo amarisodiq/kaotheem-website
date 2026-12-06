@@ -1,15 +1,50 @@
-
 import type { Metadata } from "next";
 import ServiceDetailLayout from "@/components/services/ServiceDetailLayout";
 
 export const metadata: Metadata = {
-  title: "Fabric Maintenance Services in Nigeria",
+  title: "Industrial Fabric Maintenance Services in Nigeria | Kaotheem",
   description:
-    "Kaotheem Energy Services provides industrial fabric maintenance support for oil and gas facilities and infrastructure.",
+    "Kaotheem Energy Services provides industrial surface preparation, protective coating, corrosion protection, structural maintenance, scaffolding and surface repair services in Nigeria.",
   alternates: {
     canonical: "/services/fabric-maintenance",
   },
+  openGraph: {
+    title: "Industrial Fabric Maintenance Services in Nigeria | Kaotheem",
+    description:
+      "Explore Kaotheem's surface preparation, protective coating, corrosion protection, scaffolding and structural maintenance services.",
+    url: "/services/fabric-maintenance",
+    siteName: "Kaotheem Energy Services Ltd",
+    type: "website",
+  },
 };
+
+const faqs = [
+  {
+    question: "What fabric maintenance services does Kaotheem provide?",
+    answer:
+      "Kaotheem provides surface preparation, protective coating application, corrosion protection, structural maintenance, scaffolding installation and surface repairs.",
+  },
+  {
+    question: "Does Kaotheem provide industrial protective coating?",
+    answer:
+      "Yes. We undertake protective coating application for suitable industrial surfaces and structures.",
+  },
+  {
+    question: "Does Kaotheem handle corrosion protection?",
+    answer:
+      "Yes. Our fabric maintenance services include corrosion protection for industrial structures, equipment and components.",
+  },
+  {
+    question: "Does Kaotheem provide scaffolding services?",
+    answer:
+      "Yes. We install scaffolding systems to provide access for industrial maintenance activities.",
+  },
+  {
+    question: "How can I request fabric maintenance services?",
+    answer:
+      "Email info@kaotheem.com with your facility details, project location and maintenance requirements.",
+  },
+];
 
 export default function FabricMaintenancePage() {
   return (
@@ -17,56 +52,57 @@ export default function FabricMaintenancePage() {
       eyebrow="Industrial Maintenance"
       title="Fabric"
       highlightedTitle="Maintenance"
-      description="Industrial fabric maintenance support to help protect facility structures, surfaces and infrastructure against operational and environmental conditions."
-      heroImage="/images/industrial-surface-work.jpeg"
-      heroImageAlt="Industrial surface maintenance work"
+      description="Industrial surface preparation, protective coating, corrosion protection, scaffolding and structural maintenance services for oil and gas and industrial facilities."
+      heroImage="/images/services/industrial-pipeline-protective-coating.webp"
+      heroImageAlt="Industrial pipeline protective coating application"
       introEyebrow="Fabric Maintenance"
       introTitle="Protecting Industrial Assets"
       introParagraphs={[
-        "Industrial structures and equipment are exposed to demanding operating and environmental conditions that can affect their surfaces and long-term condition.",
-        "Kaotheem Energy Services provides fabric maintenance support for industrial facilities, with work planned around project requirements, site conditions and applicable safety procedures.",
+        "Industrial structures, equipment and infrastructure are exposed to operating and environmental conditions that can cause surface deterioration and corrosion. Kaotheem Energy Services undertakes fabric maintenance works for industrial and oil and gas facilities in Nigeria.",
+        "Our services include surface preparation, protective coating application, corrosion protection, structural maintenance, scaffolding and surface repairs.",
+        "We carry out fabric maintenance activities according to project specifications, surface conditions, site requirements and applicable safety procedures.",
       ]}
-      introImage="/images/scaffold-project-work.jpeg"
-      introImageAlt="Industrial scaffolding and maintenance work"
+      introImage="/images/services/industrial-protective-coating-application.webp"
+      introImageAlt="Industrial protective coating application"
       capabilitiesEyebrow="Our Capabilities"
-      capabilitiesTitle="Fabric Maintenance Support"
-      capabilitiesDescription="Maintenance activities can be adapted to the condition of the facility and the requirements of each project."
+      capabilitiesTitle="Our Fabric Maintenance Capabilities"
+      capabilitiesDescription="Fabric maintenance services to protect industrial structures, equipment and surfaces against deterioration and corrosion."
       capabilities={[
         {
           number: "01",
           title: "Surface Preparation",
           description:
-            "Preparation of industrial surfaces before protective coating and maintenance activities.",
+            "Preparation of industrial surfaces before protective coating and other maintenance activities.",
         },
         {
           number: "02",
           title: "Protective Coating",
           description:
-            "Support for applying protective coating systems to suitable industrial surfaces.",
+            "Application of protective coating systems to suitable industrial surfaces and structures.",
         },
         {
           number: "03",
           title: "Corrosion Protection",
           description:
-            "Maintenance support aimed at protecting exposed structures and components against corrosion.",
+            "Corrosion protection works for exposed industrial structures, equipment and components.",
         },
         {
           number: "04",
           title: "Structural Maintenance",
           description:
-            "Maintenance support for industrial structures and facility components.",
+            "Maintenance of industrial structures and facility components to address deterioration and damage.",
         },
         {
           number: "05",
-          title: "Scaffolding Support",
+          title: "Scaffolding Installation",
           description:
-            "Access support for maintenance activities in elevated and difficult-to-reach areas.",
+            "Installation of scaffolding systems to provide access for industrial maintenance activities.",
         },
         {
           number: "06",
-          title: "Surface Repair",
+          title: "Surface Repairs",
           description:
-            "Support for addressing damaged or deteriorated industrial surfaces.",
+            "Repair of damaged or deteriorated industrial surfaces as part of facility maintenance works.",
         },
       ]}
       applicationsEyebrow="Where We Work"
@@ -99,6 +135,7 @@ export default function FabricMaintenancePage() {
           href: "/services/asset-integrity",
         },
       ]}
+      faqs={faqs}
       finalTitle="Planning a Fabric Maintenance Project?"
       finalDescription="Contact our team to discuss your facility maintenance requirements."
     />
