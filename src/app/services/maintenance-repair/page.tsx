@@ -1,15 +1,50 @@
-
 import type { Metadata } from "next";
 import ServiceDetailLayout from "@/components/services/ServiceDetailLayout";
 
 export const metadata: Metadata = {
-  title: "Maintenance & Repair Services in Nigeria",
+  title: "Industrial Maintenance & Repair Services in Nigeria | Kaotheem",
   description:
-    "Kaotheem Energy Services provides maintenance and repair support for industrial and oil and gas facilities.",
+    "Kaotheem Energy Services provides preventive maintenance, corrective maintenance, industrial equipment repairs, shutdown maintenance and inspection services in Nigeria.",
   alternates: {
     canonical: "/services/maintenance-repair",
   },
+  openGraph: {
+    title: "Industrial Maintenance & Repair Services in Nigeria | Kaotheem",
+    description:
+      "Explore Kaotheem's preventive maintenance, corrective maintenance, equipment repair and shutdown maintenance services for industrial facilities.",
+    url: "/services/maintenance-repair",
+    siteName: "Kaotheem Energy Services Ltd",
+    type: "website",
+  },
 };
+
+const faqs = [
+  {
+    question: "What maintenance services does Kaotheem provide?",
+    answer:
+      "Kaotheem provides preventive maintenance, corrective maintenance, equipment repairs, shutdown maintenance, equipment inspection and general industrial maintenance.",
+  },
+  {
+    question: "What is preventive maintenance?",
+    answer:
+      "Preventive maintenance involves planned activities designed to reduce unexpected equipment problems and support reliable operation.",
+  },
+  {
+    question: "Does Kaotheem provide industrial equipment repairs?",
+    answer:
+      "Yes. We undertake repairs of industrial equipment and components based on their condition and operational requirements.",
+  },
+  {
+    question: "Does Kaotheem provide shutdown maintenance?",
+    answer:
+      "Yes. Our services include maintenance activities during planned facility shutdowns and industrial turnaround operations.",
+  },
+  {
+    question: "How can I request maintenance services?",
+    answer:
+      "Email info@kaotheem.com with your equipment details, facility location and maintenance requirements.",
+  },
+];
 
 export default function MaintenanceRepairPage() {
   return (
@@ -17,56 +52,57 @@ export default function MaintenanceRepairPage() {
       eyebrow="Industrial Maintenance"
       title="Maintenance &"
       highlightedTitle="Repair"
-      description="Industrial maintenance and repair support focused on equipment condition, operational reliability and facility performance."
+      description="Industrial preventive maintenance, corrective maintenance, equipment repairs and shutdown maintenance services for oil and gas and industrial facilities."
       heroImage="/images/industrial-maintenance-team.jpeg"
       heroImageAlt="Industrial maintenance team"
       introEyebrow="Maintenance & Repair"
       introTitle="Supporting Equipment Reliability"
       introParagraphs={[
-        "Industrial equipment and facilities require regular maintenance to support safe and reliable operations.",
-        "Kaotheem Energy Services provides maintenance and repair support based on equipment condition, project requirements and applicable technical and safety procedures.",
+        "Regular maintenance is essential for the safe and reliable operation of industrial equipment and facilities. Kaotheem Energy Services undertakes maintenance and repair works for industrial and oil and gas operations in Nigeria.",
+        "Our services include preventive maintenance, corrective maintenance, equipment repairs, shutdown maintenance, equipment inspection and general industrial maintenance.",
+        "We carry out maintenance activities according to equipment condition, project specifications, site requirements and applicable safety procedures.",
       ]}
-      introImage="/images/industrial-facility.jpeg"
-      introImageAlt="Industrial facility"
+      introImage="/images/services/industrial-equipment-maintenance-repair.webp"
+      introImageAlt="Industrial equipment maintenance and repair work"
       capabilitiesEyebrow="Our Capabilities"
-      capabilitiesTitle="Maintenance & Repair Support"
-      capabilitiesDescription="Maintenance activities can be planned around facility requirements and the condition of industrial equipment."
+      capabilitiesTitle="Our Maintenance & Repair Capabilities"
+      capabilitiesDescription="Comprehensive maintenance and repair services to support industrial equipment performance and facility reliability."
       capabilities={[
         {
           number: "01",
           title: "Preventive Maintenance",
           description:
-            "Planned maintenance support intended to help reduce unexpected equipment problems.",
+            "Planned maintenance activities designed to reduce unexpected equipment problems and support reliable operation.",
         },
         {
           number: "02",
           title: "Corrective Maintenance",
           description:
-            "Maintenance activities addressing identified equipment faults and defects.",
+            "Maintenance work to address identified equipment faults, defects and operational issues.",
         },
         {
           number: "03",
           title: "Equipment Repairs",
           description:
-            "Repair support for industrial equipment and mechanical components.",
+            "Repair of industrial equipment and components based on their condition and operational requirements.",
         },
         {
           number: "04",
           title: "Shutdown Maintenance",
           description:
-            "Maintenance support during planned facility shutdowns and turnaround activities.",
+            "Maintenance activities during planned facility shutdowns and industrial turnaround operations.",
         },
         {
           number: "05",
           title: "Equipment Inspection",
           description:
-            "Inspection support to help identify equipment condition and maintenance needs.",
+            "Inspection of industrial equipment to assess its condition and identify maintenance requirements.",
         },
         {
           number: "06",
-          title: "Maintenance Support",
+          title: "General Industrial Maintenance",
           description:
-            "General maintenance assistance for industrial facilities and operating systems.",
+            "Maintenance of industrial facilities, equipment and operating systems.",
         },
       ]}
       applicationsEyebrow="Where We Work"
@@ -99,6 +135,7 @@ export default function MaintenanceRepairPage() {
           href: "/services/fabric-maintenance",
         },
       ]}
+      faqs={faqs}
       finalTitle="Need Maintenance or Repair Support?"
       finalDescription="Contact our team to discuss your equipment and facility maintenance requirements."
     />
