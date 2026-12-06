@@ -3,83 +3,111 @@ import type { Metadata } from "next";
 import ServiceDetailLayout from "@/components/services/ServiceDetailLayout";
 
 export const metadata: Metadata = {
-  title: "Industrial Rope Access Services in Nigeria",
+  title: "Rope Access Services in Nigeria | Kaotheem",
   description:
-    "Kaotheem Energy Services provides industrial rope access support for inspection, maintenance and difficult-to-access work areas.",
+    "Industrial rope access services in Nigeria, delivered by IRATA-certified technicians for inspection, maintenance and structural work in difficult-to-access areas.",
   alternates: {
     canonical: "/services/rope-access",
   },
   openGraph: {
-    title: "Rope Access Services | Kaotheem Energy Services",
+    title: "Industrial Rope Access Services | Kaotheem",
     description:
-      "Industrial access solutions supporting inspection and maintenance in difficult-to-reach locations.",
+      "IRATA-certified rope access technicians supporting industrial inspection, maintenance and structural work in Nigeria.",
     url: "/services/rope-access",
     type: "website",
   },
 };
 
+const faqs = [
+  {
+    question: "What are industrial rope access services?",
+    answer:
+      "Industrial rope access uses specialist rope-based techniques to reach elevated and difficult-to-access work areas for inspection, maintenance and other suitable industrial activities.",
+  },
+  {
+    question: "Does Kaotheem provide IRATA-certified rope access technicians?",
+    answer:
+      "Yes. Kaotheem provides rope access services supported by IRATA-certified technicians.",
+  },
+  {
+    question: "What activities can Kaotheem support through rope access?",
+    answer:
+      "Our rope access services include inspection access, industrial maintenance, structural repairs, offshore support, plant and facility maintenance, and access planning for difficult-to-reach areas.",
+  },
+  {
+    question: "Which industries can benefit from rope access?",
+    answer:
+      "Rope access can support suitable work scopes across oil and gas facilities, offshore platforms, marine structures, industrial plants, storage tanks and elevated infrastructure.",
+  },
+  {
+    question: "How can I request rope access services?",
+    answer:
+      "Contact Kaotheem Energy Services with your project location, work scope and access requirements so our team can discuss the appropriate support.",
+  },
+];
+
 export default function RopeAccessPage() {
   return (
     <ServiceDetailLayout
       eyebrow="Industrial Access Solutions"
-      title="Rope Access"
+      title="Industrial Rope Access"
       highlightedTitle="Services."
-      description="Supporting inspection and maintenance activities in elevated and difficult-to-access industrial environments."
-      heroImage="/images/rope-access-inspection.jpeg"
-      heroImageAlt="Industrial rope access work"
-      introEyebrow="Industrial Access Capabilities"
-      introTitle="Practical Access Solutions for Challenging Work Areas."
+      description="Professional industrial rope access services delivered by IRATA-certified technicians for inspection, maintenance and structural work in elevated and difficult-to-access environments."
+      heroImage="/images/services/rope-access-tank-inspection.webp"
+      heroImageAlt="Industrial rope access inspection of a storage tank"
+      introEyebrow="IRATA-Certified Rope Access"
+      introTitle="Specialist Access for Challenging Work Environments."
       introParagraphs={[
-        "Rope access provides a method of reaching elevated and difficult-to-access work locations for suitable industrial inspection and maintenance activities.",
-        "It can be considered where conventional access arrangements such as scaffolding or elevated work platforms may be impractical, subject to site conditions and a suitable risk assessment.",
-        "Each work scope should be evaluated to determine the appropriate access method, personnel requirements and safety controls.",
+        "Kaotheem Energy Services provides industrial rope access services supported by IRATA-certified technicians for suitable inspection, maintenance and structural work.",
+        "Our services help provide access to elevated and difficult-to-reach locations where conventional access arrangements, such as scaffolding or elevated work platforms, may be impractical.",
+        "Each work scope is evaluated based on site conditions, task requirements, personnel qualifications and appropriate safety controls.",
       ]}
-      introImage="/images/offshore-platform.jpeg"
-      introImageAlt="Offshore industrial platform"
-      capabilitiesEyebrow="Our Rope Access Applications"
-      capabilitiesTitle="Supporting Work in Difficult-to-Reach Areas."
-      capabilitiesDescription="Rope access may support a range of industrial activities depending on the work scope, access conditions and safety requirements."
+      introImage="/images/services/industrial-rope-access-services.webp"
+      introImageAlt="Industrial rope access services for inspection and maintenance work"
+      capabilitiesEyebrow="Our Rope Access Capabilities"
+      capabilitiesTitle="Specialist Industrial Access Services."
+      capabilitiesDescription="Our rope access team supports inspection, maintenance and structural work across challenging industrial environments."
       capabilities={[
         {
           number: "01",
-          title: "Inspection Access",
+          title: "Rope Access Inspection",
           description:
-            "Access support for inspection activities on elevated structures and difficult-to-reach areas.",
+            "Access support for inspection activities on elevated structures, equipment and difficult-to-reach areas.",
         },
         {
           number: "02",
           title: "Industrial Maintenance",
           description:
-            "Access solutions for maintenance activities where conventional access methods may be difficult to use.",
+            "Maintenance support for industrial equipment, structures and facilities in elevated work locations.",
         },
         {
           number: "03",
-          title: "Structural Work",
+          title: "Structural Repairs",
           description:
-            "Access support for work involving elevated industrial structures and infrastructure.",
+            "Access support for suitable repair and maintenance work on elevated industrial structures and infrastructure.",
         },
         {
           number: "04",
-          title: "Offshore Facilities",
+          title: "Offshore Rope Access",
           description:
-            "Access support for suitable work areas within offshore and marine industrial environments.",
+            "Rope access support for suitable inspection and maintenance activities on offshore and marine facilities.",
         },
         {
           number: "05",
-          title: "Plant & Facility Support",
+          title: "Plant & Facility Maintenance",
           description:
-            "Access solutions for selected activities within industrial plants and operating facilities.",
+            "Access support for maintenance activities across industrial plants and operating facilities.",
         },
         {
           number: "06",
-          title: "Difficult-to-Reach Areas",
+          title: "Difficult-to-Reach Access",
           description:
-            "Practical access planning for work locations where traditional access arrangements may be challenging.",
+            "Assessment and planning of access arrangements for work locations where conventional access methods may be challenging.",
         },
       ]}
       applicationsEyebrow="Work Environments"
-      applicationsTitle="Access Solutions Across Industrial Facilities."
-      applicationsDescription="Rope access suitability depends on the structure, working conditions, task requirements and approved safety arrangements."
+      applicationsTitle="Supporting Work Across Industrial Facilities."
+      applicationsDescription="Our rope access services support suitable work scopes across a range of industrial and infrastructure environments."
       applications={[
         "Offshore Platforms",
         "Oil & Gas Facilities",
@@ -88,6 +116,7 @@ export default function RopeAccessPage() {
         "Marine Structures",
         "Elevated Infrastructure",
       ]}
+      faqs={faqs}
       relatedTitle="Explore Our Related Services."
       relatedDescription="Explore other inspection and engineering capabilities that may support your industrial project."
       relatedLinks={[
@@ -105,7 +134,7 @@ export default function RopeAccessPage() {
         },
       ]}
       finalTitle="Need Rope Access Support for Your Project?"
-      finalDescription="Contact Kaotheem Energy Services to discuss your site conditions and project requirements."
+      finalDescription="Contact Kaotheem Energy Services to discuss your site conditions and rope access requirements."
     />
   );
 }
