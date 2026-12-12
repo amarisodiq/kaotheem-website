@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import Image from "next/image";
 
@@ -12,26 +11,24 @@ const footerLinks = [
   { name: "Contact", href: "/contact" },
 ];
 
-const services = [
-  "Conventional NDT",
-  "Advanced NDT",
-  "Asset Integrity",
-  "Rope Access",
-  "Engineering & Procurement",
-];
-
 export default function Footer() {
   return (
-    <footer className="bg-[#040D19] px-6 pb-8 pt-16 text-white md:px-12 lg:px-20">
+    <footer
+      aria-label="Website footer"
+      className="bg-[#040D19] px-6 pb-8 pt-16 text-white md:px-12 lg:px-20"
+    >
       <div className="mx-auto max-w-7xl">
-        <div className="grid gap-12 border-b border-white/10 pb-12 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-12 border-b border-white/10 pb-12 md:grid-cols-2 lg:grid-cols-3">
           {/* Company */}
           <div>
-            <Link href="/" className="inline-block">
+            <Link
+              href="/"
+              aria-label="Kaotheem Energy Services homepage"
+              className="inline-block"
+            >
               <Image
                 src="/images/kaotheem-logo2.png"
                 alt="Kaotheem Energy Services Ltd"
-                loading="eager"
                 width={180}
                 height={120}
                 className="h-20 w-auto object-contain"
@@ -39,38 +36,37 @@ export default function Footer() {
             </Link>
 
             <p className="mt-5 max-w-xs text-sm leading-7 text-slate-400">
-              Engineering excellence. Trusted solutions. Delivering specialized
-              engineering, inspection and industrial services.
+              Kaotheem Energy Services Ltd provides NDT inspection, asset
+              integrity, engineering and specialised industrial solutions across
+              Nigeria.
             </p>
+
+            <a
+              href="mailto:info@kaotheem.com?subject=Request%20for%20Quotation"
+              className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-blue-400 transition hover:text-white"
+            >
+              Request a Quote <span>→</span>
+            </a>
           </div>
 
           {/* Navigation */}
           <div>
             <h4 className="font-semibold">Quick Links</h4>
 
-            <ul className="mt-5 space-y-3 text-sm text-slate-400">
-              {footerLinks.map((link) => (
-                <li key={link.name}>
-                  <Link
-                    href={link.href}
-                    className="transition hover:text-blue-400"
-                  >
-                    {link.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Services */}
-          <div>
-            <h4 className="font-semibold">Our Services</h4>
-
-            <ul className="mt-5 space-y-3 text-sm text-slate-400">
-              {services.map((service) => (
-                <li key={service}>{service}</li>
-              ))}
-            </ul>
+            <nav aria-label="Footer navigation">
+              <ul className="mt-5 space-y-3 text-sm text-slate-400">
+                {footerLinks.map((link) => (
+                  <li key={link.name}>
+                    <Link
+                      href={link.href}
+                      className="transition hover:text-blue-400"
+                    >
+                      {link.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </div>
 
           {/* Contact Information */}
@@ -81,9 +77,11 @@ export default function Footer() {
               {/* Phone */}
               <a
                 href="tel:+2348160029024"
-                className="group flex items-start gap-4 transition hover:text-blue-400"
+                aria-label="Call Kaotheem Energy Services"
+                className="flex items-start gap-4 transition hover:text-blue-400"
               >
                 <svg
+                  aria-hidden="true"
                   xmlns="http://www.w3.org/2000/svg"
                   width="20"
                   height="20"
@@ -103,9 +101,11 @@ export default function Footer() {
               {/* Email */}
               <a
                 href="mailto:info@kaotheem.com"
-                className="group flex items-start gap-4 transition hover:text-blue-400"
+                aria-label="Email Kaotheem Energy Services"
+                className="flex items-start gap-4 transition hover:text-blue-400"
               >
                 <svg
+                  aria-hidden="true"
                   xmlns="http://www.w3.org/2000/svg"
                   width="20"
                   height="20"
@@ -126,6 +126,7 @@ export default function Footer() {
               {/* Address */}
               <div className="flex items-start gap-4">
                 <svg
+                  aria-hidden="true"
                   xmlns="http://www.w3.org/2000/svg"
                   width="20"
                   height="20"
@@ -140,6 +141,7 @@ export default function Footer() {
                   <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
                   <circle cx="12" cy="10" r="2.5" />
                 </svg>
+
                 <span className="leading-7">
                   No. 11 Olumeni Street, Forces Avenue, Old GRA, Port Harcourt,
                   Rivers State, Nigeria.
