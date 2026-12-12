@@ -3,16 +3,16 @@ import type { Metadata } from "next";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export const metadata: Metadata = {
-  title: "Contact Kaotheem | NDT & Engineering Enquiries Nigeria",
+  title: "Contact Us | NDT & Engineering Enquiries in Nigeria",
   description:
-    "Contact Kaotheem Energy Services Ltd in Port Harcourt, Nigeria for NDT inspection, asset integrity, engineering services and FLUXO product enquiries.",
+    "Contact Kaotheem Energy Services Ltd in Port Harcourt, Nigeria for non-destructive testing (NDT), industrial inspection, asset integrity, engineering services and FLUXO product enquiries.",
   alternates: {
     canonical: "/contact",
   },
   openGraph: {
     title: "Contact Kaotheem Energy Services Ltd",
     description:
-      "Get in touch with our team for inspection, engineering and product enquiries in Nigeria.",
+      "Contact our team for NDT inspection, engineering services and FLUXO product enquiries in Nigeria.",
     url: "/contact",
     siteName: "Kaotheem Energy Services Ltd",
     type: "website",
@@ -69,7 +69,7 @@ export default function ContactPage() {
             </div>
 
             <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-6xl lg:text-7xl">
-              Let's Start a
+              Let&apos;s Start a
               <span className="mt-2 block text-blue-400">Conversation.</span>
             </h1>
 
@@ -107,12 +107,12 @@ export default function ContactPage() {
               </p>
 
               <h2 className="mt-5 text-3xl font-bold sm:text-5xl">
-                We're Here to Help.
+                We&apos;re Here to Help.
               </h2>
 
               <p className="mt-5 leading-8 text-slate-400">
-                Reach out to us through any of the contact channels below. We'll
-                be glad to discuss your requirements.
+                Reach out to us through any of the contact channels below.
+                We&apos;ll be glad to discuss your requirements.
               </p>
             </div>
           </ScrollReveal>
@@ -297,7 +297,7 @@ export default function ContactPage() {
                   </p>
 
                   <h2 className="mt-5 text-3xl font-bold leading-tight sm:text-4xl">
-                    Let's Discuss Your
+                    Let&apos;s Discuss Your
                     <span className="block text-blue-400">Next Project.</span>
                   </h2>
 
