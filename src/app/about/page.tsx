@@ -1,30 +1,35 @@
+import Link from "next/link";
 import Image from "next/image";
 import ScrollReveal from "@/components/ui/ScrollReveal";
-
+import HeroSlideshow from "@/components/home/HeroSlideshow";
 
 import type { Metadata } from "next";
 
 
 export const metadata: Metadata = {
-  title: "About Kaotheem | NDT & Engineering Company in Nigeria",
+  title: "About Kaotheem Energy Services | NDT Company in Nigeria",
+
   description:
-    "Discover Kaotheem Energy Services Ltd, a Nigerian engineering company providing conventional and advanced non-destructive testing, asset integrity, industrial inspection and specialized engineering services.",
+    "Learn about Kaotheem Energy Services Ltd, a Nigerian NDT and engineering company providing non-destructive testing, industrial inspection and asset integrity services.",
+
   keywords: [
     "Kaotheem Energy Services",
     "NDT company in Nigeria",
+    "NDT services Nigeria",
     "non-destructive testing Nigeria",
     "industrial inspection Nigeria",
-    "asset integrity services",
-    "advanced NDT services",
-    "engineering services Nigeria",
+    "asset integrity services Nigeria",
+    "engineering company Nigeria",
   ],
+
   alternates: {
     canonical: "/about",
   },
+
   openGraph: {
     title: "About Kaotheem Energy Services Ltd",
     description:
-      "Learn about our NDT inspection, asset integrity and engineering capabilities in Nigeria.",
+      "Discover Kaotheem's non-destructive testing, industrial inspection, asset integrity and engineering capabilities in Nigeria.",
     url: "/about",
     siteName: "Kaotheem Energy Services Ltd",
     type: "website",
@@ -40,9 +45,10 @@ export default function AboutPage() {
         <div className="absolute inset-0">
           <Image
             src="/images/offshore-platform.jpeg"
-            alt="Offshore industrial engineering environment"
+            alt="Offshore oil and gas industrial platform"
             fill
             priority
+            sizes="100vw"
             className="object-cover opacity-30"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#071321] via-[#071321]/90 to-[#071321]/50" />
@@ -55,20 +61,29 @@ export default function AboutPage() {
             </p>
 
             <h1 className="max-w-4xl text-5xl font-bold leading-tight sm:text-6xl lg:text-7xl">
-              Engineering Solutions.
+              NDT & Engineering Solutions.
               <span className="block text-blue-400">Built on Integrity.</span>
             </h1>
 
             <p className="mt-8 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
-              Delivering inspection, non-destructive testing and specialized
-              engineering solutions for demanding industrial environments.
+              Kaotheem Energy Services Ltd is an indigenous Nigerian engineering
+              and oil and gas services company providing non-destructive
+              testing, industrial inspection, asset integrity and specialized
+              engineering solutions.
             </p>
 
-            <div className="mt-10 flex flex-wrap gap-3 text-sm text-slate-400">
-              <span>Home</span>
-              <span>/</span>
-              <span className="text-blue-400">About Us</span>
-            </div>
+            <nav
+              aria-label="Breadcrumb"
+              className="mt-10 flex flex-wrap items-center gap-3 text-sm text-slate-400"
+            >
+              <Link href="/" className="transition hover:text-blue-400">
+                Home
+              </Link>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page" className="text-blue-400">
+                About Us
+              </span>
+            </nav>
           </div>
         </ScrollReveal>
       </section>
@@ -78,15 +93,9 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-7xl items-center gap-16 px-6 py-24 lg:grid-cols-2 lg:px-10 lg:py-32">
           {/* Company Image */}
           <ScrollReveal direction="left">
-            <div className="relative aspect-[4/5] overflow-hidden border border-white/10">
-              <Image
-                src="/images/ndt-field-inspection.jpeg"
-                alt="Industrial inspection and non-destructive testing"
-                fill
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 50vw"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#071321]/60 to-transparent" />
+            <div className="relative aspect-4/5 overflow-hidden border border-white/10">
+              <HeroSlideshow />
+              <div className="absolute inset-0 bg-linear-to-t from-[#071321]/60 to-transparent" />
             </div>
           </ScrollReveal>
 
@@ -98,30 +107,41 @@ export default function AboutPage() {
               </p>
 
               <h2 className="mt-6 text-4xl font-bold leading-tight sm:text-5xl">
-                A Partner in
+                Your Trusted Partner in
                 <span className="block text-blue-400">
-                  Industrial Excellence.
+                  NDT & Industrial Engineering.
                 </span>
               </h2>
 
               <p className="mt-8 leading-8 text-slate-400">
-                Kaotheem Energy Services Limited is an indigenous engineering
-                and oil and gas services company providing inspection,
-                non-destructive testing and specialized technical solutions for
-                industrial operations.
+                Kaotheem Energy Services Ltd is an indigenous Nigerian
+                engineering and oil and gas services company providing
+                non-destructive testing (NDT), industrial inspection, asset
+                integrity and specialized engineering solutions.
               </p>
 
               <p className="mt-5 leading-8 text-slate-400">
-                Our capabilities span conventional and advanced inspection
-                methods, asset integrity and other specialized engineering
-                services designed to support demanding operating environments.
+                We support industrial operations through conventional and
+                advanced NDT methods, inspection services and technical
+                engineering support designed to help assess equipment condition
+                and support asset reliability.
               </p>
 
               <p className="mt-5 leading-8 text-slate-400">
-                We are committed to delivering professional services through
-                technical expertise, responsible operations and a focus on
-                quality and reliability.
+                Our approach is built on technical competence, professionalism,
+                safety and a commitment to delivering dependable services that
+                meet client and project requirements.
               </p>
+
+              <div className="mt-8">
+                <Link
+                  href="/services"
+                  className="inline-flex items-center gap-3 text-sm font-semibold text-blue-400 transition hover:text-white"
+                >
+                  Explore Our Services
+                  <span aria-hidden="true">→</span>
+                </Link>
+              </div>
             </div>
           </ScrollReveal>
         </div>
@@ -156,9 +176,10 @@ export default function AboutPage() {
                 <h3 className="mt-8 text-2xl font-bold">What Drives Us</h3>
 
                 <p className="mt-5 leading-8 text-slate-400">
-                  To deliver dependable engineering, inspection and technical
-                  solutions through professional service, technical competence
-                  and a commitment to quality, safety and operational integrity.
+                  To provide reliable engineering, non-destructive testing,
+                  inspection and technical services through professional
+                  expertise, quality-focused processes and a commitment to
+                  safety and operational integrity.
                 </p>
               </div>
 
@@ -171,9 +192,10 @@ export default function AboutPage() {
                 <h3 className="mt-8 text-2xl font-bold">Where We Are Going</h3>
 
                 <p className="mt-5 leading-8 text-slate-400">
-                  To be a trusted engineering and technical services partner,
-                  recognized for delivering reliable solutions and contributing
-                  to the integrity and performance of industrial assets.
+                  To be a trusted engineering and technical services company,
+                  recognized for delivering dependable solutions and
+                  contributing to the safety, integrity and performance of
+                  industrial assets.
                 </p>
               </div>
             </div>
@@ -275,37 +297,37 @@ export default function AboutPage() {
                   number: "01",
                   title: "Asset Integrity & Inspection",
                   description:
-                    "Inspection and condition assessment services supporting the reliability and integrity of industrial assets.",
+                    "Inspection and condition assessment services to help evaluate the condition, reliability and integrity of industrial assets.",
                 },
                 {
                   number: "02",
-                  title: "Non-Destructive Testing",
+                  title: "Non-Destructive Testing (NDT)",
                   description:
-                    "Conventional and advanced NDT methods for identifying material defects and assessing component condition.",
+                    "Conventional and advanced NDT methods for examining materials and components without causing damage.",
                 },
                 {
                   number: "03",
                   title: "Rope Access Services",
                   description:
-                    "Specialized access solutions supporting inspection, installation and industrial maintenance activities.",
+                    "Specialized rope access solutions for inspection and maintenance in elevated and difficult-to-reach industrial locations.",
                 },
                 {
                   number: "04",
                   title: "Mechanical Services",
                   description:
-                    "Mechanical engineering support for industrial equipment, facilities and operational requirements.",
+                    "Mechanical engineering and maintenance support for industrial equipment and facilities.",
                 },
                 {
                   number: "05",
                   title: "Electrical & Instrumentation",
                   description:
-                    "Electrical and instrumentation services supporting industrial systems and technical operations.",
+                    "Electrical and instrumentation support for industrial systems, equipment and operational requirements.",
                 },
                 {
                   number: "06",
                   title: "Engineering & Procurement",
                   description:
-                    "Engineering support and procurement solutions for industrial projects and operational needs.",
+                    "Engineering support and procurement solutions for industrial projects and operational requirements.",
                 },
               ].map((service) => (
                 <article
@@ -356,7 +378,7 @@ export default function AboutPage() {
           <ScrollReveal direction="left">
             <div className="relative aspect-[4/5] overflow-hidden border border-white/10">
               <Image
-                src="/images/industrial-maintenance-team.jpeg"
+                src="/images/services/helideck-safety-net.webp"
                 alt="Industrial engineering and maintenance team"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -389,33 +411,34 @@ export default function AboutPage() {
               </h2>
 
               <p className="mt-7 leading-8 text-slate-400">
-                Industrial operations require dependable technical support,
-                careful inspection and responsible service delivery. Our
-                approach is built around understanding client requirements and
-                providing solutions suited to demanding operating environments.
+                Industrial operations require reliable technical support,
+                competent personnel and careful attention to safety and quality.
+                Kaotheem Energy Services provides engineering and inspection
+                support shaped around the technical and operational requirements
+                of each project.
               </p>
 
               <div className="mt-10 space-y-7">
                 {[
                   {
-                    title: "Technical Capabilities",
+                    title: "Technical Expertise",
                     description:
-                      "Conventional and advanced inspection methods alongside specialized engineering services.",
+                      "Conventional and advanced NDT capabilities, inspection methods and specialized engineering support.",
                   },
                   {
-                    title: "Quality-Focused Approach",
+                    title: "Quality & Professional Standards",
                     description:
-                      "Attention to professional standards, inspection processes and service quality.",
+                      "A quality-focused approach to inspection, engineering activities and service delivery.",
                   },
                   {
-                    title: "Safety & Responsibility",
+                    title: "Safety & Operational Responsibility",
                     description:
-                      "A commitment to responsible operations and safe working practices.",
+                      "Commitment to responsible work practices and safety across industrial operating environments.",
                   },
                   {
-                    title: "Client-Focused Service",
+                    title: "Client-Focused Solutions",
                     description:
-                      "Solutions shaped around project requirements and operational needs.",
+                      "Understanding project requirements and providing appropriate technical support to meet operational needs.",
                   },
                 ].map((item, index) => (
                   <div key={item.title} className="flex gap-5">
@@ -468,42 +491,43 @@ export default function AboutPage() {
                   number: "01",
                   title: "Oil & Gas",
                   description:
-                    "Inspection and engineering support for upstream, midstream and downstream operations.",
+                    "NDT, inspection and engineering support for upstream, midstream and downstream operations.",
                   image: "/images/offshore-platform.jpeg",
                 },
                 {
                   number: "02",
                   title: "Petrochemical",
                   description:
-                    "Technical inspection and asset integrity support for processing facilities.",
+                    "Inspection and asset integrity support for processing plants and petrochemical facilities.",
                   image: "/images/industrial-facility.jpeg",
                 },
                 {
                   number: "03",
                   title: "Marine & Offshore",
                   description:
-                    "Specialized inspection and engineering support for marine and offshore environments.",
-                  image: "/images/rope-access-inspection.jpeg",
+                    "Inspection and specialized engineering support for marine vessels and offshore installations.",
+                  image: "/images/services/helideck-safety-net-2.webp",
                 },
                 {
                   number: "04",
                   title: "Energy & Utilities",
                   description:
-                    "Inspection and maintenance support for industrial energy infrastructure.",
+                    "Technical inspection and maintenance support for energy infrastructure and utility facilities.",
                   image: "/images/electrical-inspection.jpeg",
                 },
                 {
                   number: "05",
                   title: "Construction & Infrastructure",
                   description:
-                    "Engineering and technical support for construction and infrastructure projects.",
-                  image: "/images/scaffold-project-work.jpeg",
+                    "Inspection and engineering support for construction works, structural components and infrastructure projects.",
+                  image:
+                    "/images/services/civil-construction-site-inspection.webp",
                 },
                 {
                   number: "06",
                   title: "Industrial Manufacturing",
                   description:
-                    "Inspection and technical services supporting industrial equipment and facilities.",
+                    "NDT inspection and technical support for industrial equipment, materials and manufacturing facilities.",
                   image: "/images/industrial-tube-inspection.jpeg",
                 },
               ].map((industry) => (
@@ -547,7 +571,7 @@ export default function AboutPage() {
 
               <div className="relative">
                 <p className="text-xs font-semibold uppercase tracking-[0.25em] text-blue-400">
-                  Let's Work Together
+                  Let&apos;s Work Together
                 </p>
 
                 <h2 className="mx-auto mt-6 max-w-3xl text-4xl font-bold leading-tight sm:text-5xl">
@@ -558,23 +582,24 @@ export default function AboutPage() {
                 </h2>
 
                 <p className="mx-auto mt-6 max-w-2xl leading-8 text-slate-400">
-                  Speak with Kaotheem Energy Services about your NDT,
-                  inspection, asset integrity and engineering requirements.
+                  Speak with Kaotheem Energy Services about your non-destructive
+                  testing, industrial inspection, asset integrity and
+                  engineering requirements.
                 </p>
 
                 <div className="mt-10 flex flex-wrap justify-center gap-4">
                   <a
-                    href="/contact"
+                    href="mailto:info@kaotheem.com?subject=Request%20for%20Quotation"
                     className="bg-blue-600 px-8 py-4 text-sm font-semibold text-white transition hover:bg-blue-500"
                   >
-                    Contact Our Team →
+                    Request a Quote →
                   </a>
 
                   <a
                     href="mailto:info@kaotheem.com"
                     className="border border-white/20 px-8 py-4 text-sm font-semibold text-white transition hover:border-blue-400 hover:text-blue-400"
                   >
-                    Send an Email
+                    Email Our Team
                   </a>
                 </div>
               </div>

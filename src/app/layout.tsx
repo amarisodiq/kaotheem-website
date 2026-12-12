@@ -15,14 +15,27 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://kaotheem.com"),
+
   title: {
     default: "Kaotheem Energy Services Ltd",
     template: "%s | Kaotheem Energy Services Ltd",
   },
+
   description:
-    "Kaotheem Energy Services Ltd provides NDT, inspection, asset integrity and engineering services in Nigeria.",
+    "Kaotheem Energy Services Ltd is a Nigerian engineering company providing non-destructive testing (NDT), industrial inspection, asset integrity and specialized engineering services.",
+
+  openGraph: {
+    title: "Kaotheem Energy Services Ltd",
+    description:
+      "NDT, industrial inspection, asset integrity and engineering services in Nigeria.",
+    url: "https://kaotheem.com",
+    siteName: "Kaotheem Energy Services Ltd",
+    locale: "en_NG",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
