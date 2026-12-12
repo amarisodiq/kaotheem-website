@@ -27,7 +27,7 @@ export default function ProductsPage() {
       {/* HERO */}
       <section className="relative isolate overflow-hidden border-b border-white/10">
         <Image
-          src="/images/fluxo_full.jpg"
+          src="/images/fluxo_full.webp"
           alt="Industrial inspection and non-destructive testing"
           fill
           priority
