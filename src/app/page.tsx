@@ -467,7 +467,7 @@ export default function Home() {
               <div className="mb-8 flex justify-center">
                 <div className="rounded-lg bg-white px-6 py-4">
                   <Image
-                    src="/images/srem-logo.png"
+                    src="/images/brand/srem-logo.webp"
                     alt="SREM Technologies"
                     width={180}
                     height={80}

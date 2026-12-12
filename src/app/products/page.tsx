@@ -97,7 +97,7 @@ export default function ProductsPage() {
               <div className="mb-5 flex justify-center">
                 <div className="flex h-48 items-center justify-center px-8 py-4">
                   <Image
-                    src="/images/srem-logo.png"
+                    src="/images/brand/srem-logo.webp"
                     alt="SREM Technologies"
                     width={340}
                     height={150}
@@ -147,11 +147,11 @@ export default function ProductsPage() {
                   including the trusted{" "}
                   <span className="font-semibold text-[#071321]">FLUXO®</span>{" "}
                   range of magnetic particle inspection and penetrant testing
-                  consumables for customers across Nigeria and Sub-Saharan Africa. Through this
-                  distributor relationship, we support the supply of quality NDT
-                  products for inspection professionals, industrial operators,
-                  and oil and gas companies. Product enquiries and supply
-                  arrangements are handled by our team.
+                  consumables for customers across Nigeria and Sub-Saharan
+                  Africa. Through this distributor relationship, we support the
+                  supply of quality NDT products for inspection professionals,
+                  industrial operators, and oil and gas companies. Product
+                  enquiries and supply arrangements are handled by our team.
                 </p>
               </div>
             </div>
