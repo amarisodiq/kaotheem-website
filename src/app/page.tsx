@@ -952,12 +952,22 @@ export default function Home() {
                   {/* Phone */}
                   <div>
                     <p className="text-sm text-slate-400">Call us</p>
-                    <a
-                      href="tel:+2348160029024"
-                      className="mt-1 inline-block text-lg font-semibold transition hover:text-blue-400"
-                    >
-                      +234 816 002 9024
-                    </a>
+
+                    <div className="mt-1 space-y-2">
+                      <a
+                        href="tel:+2348160029024"
+                        className="block text-lg font-semibold transition hover:text-blue-400"
+                      >
+                        +234 816 002 9024
+                      </a>
+
+                      <a
+                        href="tel:+2348084158103"
+                        className="block text-lg font-semibold transition hover:text-blue-400"
+                      >
+                        +234 808 415 8103
+                      </a>
+                    </div>
                   </div>
                 </div>
 
