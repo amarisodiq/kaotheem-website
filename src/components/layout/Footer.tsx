@@ -74,12 +74,8 @@ export default function Footer() {
             <h4 className="font-semibold">Contact Information</h4>
 
             <div className="mt-6 space-y-5 text-sm text-slate-400">
-              {/* Phone */}
-              <a
-                href="tel:+2348160029024"
-                aria-label="Call Kaotheem Energy Services"
-                className="flex items-start gap-4 transition hover:text-blue-400"
-              >
+              {/* Phone Numbers */}
+              <div className="flex items-start gap-4">
                 <svg
                   aria-hidden="true"
                   xmlns="http://www.w3.org/2000/svg"
@@ -95,8 +91,25 @@ export default function Footer() {
                 >
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.35 1.84.58 2.8.7A2 2 0 0 1 22 16.92z" />
                 </svg>
-                <span>+234 816 002 9024</span>
-              </a>
+
+                <div className="space-y-3">
+                  <a
+                    href="tel:+2348160029024"
+                    aria-label="Call Kaotheem on +234 816 002 9024"
+                    className="block transition hover:text-blue-400"
+                  >
+                    +234 816 002 9024
+                  </a>
+
+                  <a
+                    href="tel:+2348084158103"
+                    aria-label="Call Kaotheem on +234 808 415 8103"
+                    className="block transition hover:text-blue-400"
+                  >
+                    +234 808 415 8103
+                  </a>
+                </div>
+              </div>
 
               {/* Email */}
               <a

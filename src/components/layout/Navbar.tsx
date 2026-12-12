@@ -116,12 +116,21 @@ export default function Navbar() {
               Request a Quote
             </a>
 
-            <a
-              href="tel:+2348160029024"
-              className="mt-2 border border-white/20 px-5 py-4 text-center text-sm font-medium text-slate-300"
-            >
-              Call +234 816 002 9024
-            </a>
+            <div className="mt-2 space-y-2">
+              <a
+                href="tel:+2348160029024"
+                className="block border border-white/20 px-5 py-4 text-center text-sm font-medium text-slate-300 transition hover:border-blue-400 hover:text-blue-400"
+              >
+                Call +234 816 002 9024
+              </a>
+
+              <a
+                href="tel:+2348084158103"
+                className="block border border-white/20 px-5 py-4 text-center text-sm font-medium text-slate-300 transition hover:border-blue-400 hover:text-blue-400"
+              >
+                Call +234 808 415 8103
+              </a>
+            </div>
           </div>
         </div>
       )}

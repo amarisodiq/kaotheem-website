@@ -147,12 +147,21 @@ export default function ContactPage() {
                   Speak directly with our team about your requirements.
                 </p>
 
-                <a
-                  href="tel:+2348160029024"
-                  className="mt-7 inline-block text-sm font-semibold text-blue-400 transition hover:text-white"
-                >
-                  +234 816 002 9024 →
-                </a>
+                <div className="mt-7 space-y-3">
+                  <a
+                    href="tel:+2348160029024"
+                    className="block text-sm font-semibold text-blue-400 hover:text-white"
+                  >
+                    +234 816 002 9024
+                  </a>
+
+                  <a
+                    href="tel:+2348084158103"
+                    className="block text-sm font-semibold text-blue-400 hover:text-white"
+                  >
+                    +234 808 415 8103
+                  </a>
+                </div>
               </div>
             </ScrollReveal>
 
