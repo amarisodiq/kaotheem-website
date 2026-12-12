@@ -12,22 +12,34 @@ const slides = [
     subtitle: "Supporting critical industrial operations.",
   },
   {
-    src: "/images/ndt-field-inspection.jpeg",
-    alt: "Non-destructive testing field inspection",
-    title: "Precision in Every Inspection.",
-    subtitle: "Reliable non-destructive testing solutions.",
+    src: "/images/services/helideck-safety-net-2.webp",
+    alt: "Helideck safety net inspection",
+    title: "Ensuring Safety at Every Level.",
+    subtitle: "Specialized inspection and maintenance services for helidecks.",
   },
   {
-    src: "/images/pipeline-field-testing.jpeg",
-    alt: "Industrial pipeline field testing",
-    title: "Protecting Critical Assets.",
-    subtitle: "Supporting safety and asset integrity.",
+    src: "/images/services/magnetic-particle-testing.webp",
+    alt: "Magnetic particle testing inspection",
+    title: "Detecting Flaws Before They Become Failures.",
+    subtitle: "Conventional non-destructive testing for critical components.",
   },
   {
-    src: "/images/rope-access-inspection.jpeg",
+    src: "/images/services/helideck-structural-assessment.webp",
+    alt: "Helideck structural assessment",
+    title: "Structural Integrity. Operational Confidence.",
+    subtitle: "Comprehensive structural assessments for helidecks and offshore platforms.",
+  },
+  {
+    src: "/images/services/industrial-rope-access-services.webp",
     alt: "Industrial rope access inspection",
     title: "Expertise Without Limits.",
     subtitle: "Specialized access and inspection services.",
+  },
+  {
+    src: "/images/services/ultrasonic-tank-inspection.webp",
+    alt: "Ultrasonic tank inspection",
+    title: "Precision in Every Inspection.",
+    subtitle: "Conventional non-destructive testing for critical components.",
   },
 ];
 

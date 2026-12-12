@@ -25,6 +25,7 @@ export default function Navbar() {
           <Image
             src="/images/kaotheem-logo2.png"
             alt="Kaotheem Energy Services Ltd"
+            loading="eager"
             width={150}
             height={100}
             priority

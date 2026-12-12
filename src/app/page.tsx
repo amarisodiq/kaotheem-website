@@ -1,19 +1,33 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { Metadata } from "next";
 import HeroSlideshow from "@/components/home/HeroSlideshow";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export const metadata: Metadata = {
-  title: "NDT Inspection & Engineering Services in Nigeria",
+  title: "NDT Inspection & Asset Integrity Services in Nigeria | Kaotheem",
   description:
-    "Kaotheem Energy Services Ltd provides conventional and advanced NDT, PAUT, asset integrity, industrial inspection and engineering services in Nigeria. Enquire about FLUXO NDT products and consumables.",
+    "Kaotheem Energy Services Ltd provides conventional and advanced non-destructive testing (NDT), PAUT, asset integrity inspection, rope access, equipment hiring and engineering services in Nigeria. Based in Port Harcourt.",
+  keywords: [
+    "NDT services in Nigeria",
+    "NDT inspection companies in Nigeria",
+    "non-destructive testing Nigeria",
+    "advanced NDT services",
+    "PAUT inspection Nigeria",
+    "asset integrity services Nigeria",
+    "industrial inspection Nigeria",
+    "NDT equipment hire Nigeria",
+    "oil and gas inspection services Nigeria",
+    "engineering services Port Harcourt",
+    "FLUXO NDT products Nigeria",
+  ],
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "NDT Inspection & Engineering Services | Kaotheem",
+    title: "NDT Inspection & Asset Integrity Services in Nigeria | Kaotheem",
     description:
-      "Professional NDT, asset integrity, industrial inspection and engineering solutions in Nigeria.",
+      "Conventional and advanced NDT, asset integrity, industrial inspection and engineering solutions from Kaotheem Energy Services Ltd, Nigeria.",
     url: "/",
     siteName: "Kaotheem Energy Services Ltd",
     type: "website",
@@ -33,33 +47,34 @@ export default function Home() {
               <div className="mb-8 flex items-center gap-3">
                 <span className="h-px w-10 bg-blue-500" />
                 <span className="text-xs font-semibold uppercase tracking-[0.25em] text-blue-400">
-                  Engineering Excellence. Trusted Solutions.
+                  ENGINEERING • INSPECTION • ASSET INTEGRITY
                 </span>
               </div>
 
               <h1 className="max-w-2xl text-5xl font-bold leading-[1.08] tracking-tight sm:text-6xl lg:text-7xl">
-                Protecting Assets.
+                NDT Inspection &
                 <span className="mt-2 block text-blue-400">
-                  Ensuring Integrity.
+                  Engineering Services in Nigeria
                 </span>
               </h1>
 
               <p className="mt-8 max-w-xl text-base leading-8 text-slate-400 sm:text-lg">
-                Delivering non-destructive testing, asset integrity and
-                specialized engineering solutions for demanding industrial
-                environments.
+                Kaotheem Energy Services Ltd delivers conventional and advanced
+                non-destructive testing, asset integrity inspection, rope access
+                and specialised engineering solutions for the oil and gas,
+                marine and industrial sectors.
               </p>
 
               <div className="mt-10 flex flex-wrap gap-4">
-                <a
+                <Link
                   href="/services"
                   className="bg-blue-600 px-7 py-4 text-sm font-semibold transition hover:bg-blue-500"
                 >
                   Explore Our Services →
-                </a>
+                </Link>
 
                 <a
-                  href="/contact"
+                  href="mailto:info@kaotheem.com?subject=Request%20for%20Quotation"
                   className="border border-white/20 px-7 py-4 text-sm font-semibold transition hover:border-blue-400 hover:text-blue-400"
                 >
                   Request a Quotation
@@ -100,18 +115,23 @@ export default function Home() {
           <ScrollReveal>
             <div className="mb-16 max-w-2xl">
               <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-blue-400">
-                What We Do
+                NDT & Inspection Services
               </p>
 
               <h2 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
-                Precision Inspection.
-                <span className="block text-blue-400">Reliable Results.</span>
+                Non-Destructive Testing
+                <span className="block text-blue-400">
+                  & Industrial Inspection.
+                </span>
               </h2>
 
               <p className="mt-6 leading-8 text-slate-400">
-                We provide conventional and advanced non-destructive testing
-                solutions to assess asset condition, identify defects and
-                support the integrity of critical industrial infrastructure.
+                Kaotheem provides conventional and advanced non-destructive
+                testing (NDT) services for the inspection and evaluation of
+                industrial equipment, structures and critical assets. Our
+                inspection capabilities support defect detection, condition
+                assessment and asset integrity across the oil and gas, marine
+                and industrial sectors.
               </p>
             </div>
           </ScrollReveal>
@@ -122,8 +142,8 @@ export default function Home() {
               <div className="group border border-white/10 bg-[#0d2034] p-8 transition duration-300 hover:border-blue-500/60">
                 <div className="relative mb-7 aspect-[16/9] overflow-hidden">
                   <Image
-                    src="/images/ndt-field-inspection.jpeg"
-                    alt="Conventional NDT field inspection"
+                    src="/images/services/magnetic-particle-testing.webp"
+                    alt="Magnetic Particle Testing"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
                     className="object-cover transition duration-700 group-hover:scale-105"
@@ -134,13 +154,15 @@ export default function Home() {
                 </span>
 
                 <h3 className="mt-6 text-2xl font-bold">
-                  Conventional Testing
+                  Conventional Non-Destructive Testing
                 </h3>
 
                 <p className="mt-4 leading-7 text-slate-400">
-                  Established inspection methods for identifying surface and
-                  subsurface discontinuities across industrial materials and
-                  components.
+                  Conventional non-destructive testing methods for examining
+                  materials, welds and industrial components. Our methods
+                  include visual testing, ultrasonic testing, magnetic particle
+                  testing, liquid penetrant testing, eddy current testing and
+                  positive material identification.
                 </p>
 
                 <div className="mt-8 flex flex-wrap gap-2">
@@ -161,20 +183,20 @@ export default function Home() {
                   ))}
                 </div>
 
-                <a
+                <Link
                   href="/services/conventional-ndt"
                   className="mt-10 inline-block text-sm font-semibold text-blue-400 transition group-hover:text-white"
                 >
                   Explore Conventional NDT →
-                </a>
+                </Link>
               </div>
 
               {/* Advanced NDT */}
               <div className="group border border-white/10 bg-[#0d2034] p-8 transition duration-300 hover:border-blue-500/60">
                 <div className="relative mb-7 aspect-[16/9] overflow-hidden">
                   <Image
-                    src="/images/industrial-tube-inspection.jpeg"
-                    alt="Advanced industrial inspection"
+                    src="/images/services/long-range-ultrasonic-testing.webp"
+                    alt="Long Range Ultrasonic Testing"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
                     className="object-cover transition duration-700 group-hover:scale-105"
@@ -184,11 +206,15 @@ export default function Home() {
                   02 / ADVANCED NDT
                 </span>
 
-                <h3 className="mt-6 text-2xl font-bold">Advanced Inspection</h3>
+                <h3 className="mt-6 text-2xl font-bold">
+                  Advanced NDT Inspection
+                </h3>
 
                 <p className="mt-4 leading-7 text-slate-400">
-                  Advanced inspection technologies for complex geometries,
-                  critical assets and demanding industrial applications.
+                  Advanced non-destructive testing techniques for detailed
+                  inspection of welds, pipelines, storage tanks and industrial
+                  components. Our listed methods include PAUT, TOFD, PEC,
+                  long-range ultrasonic testing, ACFM, AUT, MFL and IRIS.
                 </p>
 
                 <div className="mt-8 flex flex-wrap gap-2">
@@ -211,19 +237,19 @@ export default function Home() {
                   ))}
                 </div>
 
-                <a
+                <Link
                   href="/services/advanced-ndt"
                   className="mt-10 inline-block text-sm font-semibold text-blue-400 transition group-hover:text-white"
                 >
                   Explore Advanced NDT →
-                </a>
+                </Link>
               </div>
 
               {/* Asset Integrity */}
               <div className="group border border-white/10 bg-[#0d2034] p-8 transition duration-300 hover:border-blue-500/60">
                 <div className="relative mb-7 aspect-[16/9] overflow-hidden">
                   <Image
-                    src="/images/industrial-facility.jpeg"
+                    src="/images/services/asset-integrity-inspection.webp"
                     alt="Industrial facility asset integrity"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
@@ -235,28 +261,29 @@ export default function Home() {
                 </span>
 
                 <h3 className="mt-6 text-2xl font-bold">
-                  Asset Integrity & Inspection
+                  Asset Integrity Inspection & Assessment
                 </h3>
 
                 <p className="mt-4 leading-7 text-slate-400">
-                  Inspection and condition assessment solutions designed to
-                  support equipment reliability, operational safety and asset
-                  life extension.
+                  Inspection and condition assessment services to help evaluate
+                  the condition of industrial assets, identify potential
+                  deterioration and support equipment reliability and
+                  operational integrity.
                 </p>
 
-                <a
+                <Link
                   href="/services/asset-integrity"
                   className="mt-10 inline-block text-sm font-semibold text-blue-400 transition group-hover:text-white"
                 >
                   Discover Our Capabilities →
-                </a>
+                </Link>
               </div>
 
               {/* Rope Access */}
               <div className="group border border-white/10 bg-[#0d2034] p-8 transition duration-300 hover:border-blue-500/60">
                 <div className="relative mb-7 aspect-[16/9] overflow-hidden">
                   <Image
-                    src="/images/rope-access-inspection.jpeg"
+                    src="/images/services/industrial-rope-access-services.webp"
                     alt="Industrial rope access inspection"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
@@ -268,20 +295,22 @@ export default function Home() {
                 </span>
 
                 <h3 className="mt-6 text-2xl font-bold">
-                  Specialized Access Solutions
+                  Industrial Rope Access Services
                 </h3>
 
                 <p className="mt-4 leading-7 text-slate-400">
-                  Specialized access support for inspection, mechanical
-                  installation, structural work, fabrication and maintenance.
+                  Rope access solutions for working at height and reaching
+                  difficult-to-access industrial structures and equipment.
+                  Supporting inspection, maintenance and other specialised
+                  industrial activities.
                 </p>
 
-                <a
+                <Link
                   href="/services/rope-access"
                   className="mt-10 inline-block text-sm font-semibold text-blue-400 transition group-hover:text-white"
                 >
                   Discover Rope Access →
-                </a>
+                </Link>
               </div>
             </div>
           </ScrollReveal>
@@ -304,12 +333,12 @@ export default function Home() {
               </p>
             </div>
 
-            <a
+            <Link
               href="/services"
               className="inline-flex shrink-0 items-center justify-center gap-3 bg-blue-600 px-7 py-4 text-sm font-semibold text-white transition hover:bg-blue-500"
             >
               Explore All Services <span>→</span>
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -324,7 +353,7 @@ export default function Home() {
 
               <div className="relative aspect-[4/5] overflow-hidden border border-white/10">
                 <Image
-                  src="/images/ndt-field-inspection.jpeg"
+                  src="/images/services/helideck-structural-assessment.webp"
                   alt="Industrial inspection work by Kaotheem Energy Services"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -366,24 +395,29 @@ export default function Home() {
               </h2>
 
               <p className="mt-8 leading-8 text-slate-400">
-                Kaotheem Energy Services Limited is an indigenous engineering
-                and oil and gas services company providing inspection,
-                non-destructive testing and specialized technical solutions for
-                industrial operations.
+                Kaotheem Energy Services Ltd is an indigenous Nigerian
+                engineering and oil and gas services company based in Port
+                Harcourt, Rivers State. We provide non-destructive testing
+                (NDT), industrial inspection, asset integrity and specialised
+                engineering services to support operations across the energy,
+                marine and industrial sectors.
               </p>
 
               <p className="mt-5 leading-8 text-slate-400">
-                Our capabilities span conventional and advanced inspection
-                methods, asset integrity and other specialized engineering
-                services designed to support demanding operating environments.
+                Our services cover conventional and advanced NDT methods,
+                equipment inspection, rope access, engineering support and other
+                technical solutions. We work to help clients assess asset
+                condition, identify potential defects and make informed
+                decisions about the integrity and maintenance of their equipment
+                and infrastructure.
               </p>
 
               <div className="mt-10 space-y-5">
                 {[
-                  "Non-Destructive Testing",
-                  "Advanced Inspection Technologies",
-                  "Asset Integrity Solutions",
-                  "Specialized Engineering Services",
+                  "Conventional & Advanced NDT",
+                  "Industrial Inspection & Asset Integrity",
+                  "Rope Access & Specialised Services",
+                  "Engineering & Technical Support",
                 ].map((item) => (
                   <div key={item} className="flex items-center gap-4">
                     <span className="flex h-6 w-6 items-center justify-center border border-blue-500/40 text-xs text-blue-400">
@@ -394,18 +428,18 @@ export default function Home() {
                 ))}
               </div>
 
-              <a
+              <Link
                 href="/about"
                 className="mt-12 inline-flex items-center gap-3 border-b border-blue-500 pb-3 text-sm font-semibold text-blue-400 transition hover:text-white"
               >
                 Discover Our Company →
-              </a>
+              </Link>
             </div>
           </ScrollReveal>
         </div>
       </section>
 
-            {/* Company Statistics */}
+      {/* Company Statistics */}
       <section className="border-y border-white/10 bg-[#0a1929]">
         <div className="mx-auto grid max-w-7xl grid-cols-1 divide-y divide-white/10 px-6 py-12 sm:grid-cols-3 sm:divide-x sm:divide-y-0 lg:px-10">
           {[
@@ -413,10 +447,7 @@ export default function Home() {
             { number: "150+", label: "Projects Completed" },
             { number: "50+", label: "Certified Experts" },
           ].map((stat) => (
-            <div
-              key={stat.label}
-              className="px-6 py-8 text-center sm:py-6"
-            >
+            <div key={stat.label} className="px-6 py-8 text-center sm:py-6">
               <p className="text-4xl font-bold tracking-tight text-blue-400 sm:text-5xl">
                 {stat.number}
               </p>
@@ -433,45 +464,57 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-10 lg:py-24">
           <ScrollReveal>
             <div className="mx-auto max-w-4xl text-center">
+              <div className="mb-8 flex justify-center">
+                <div className="rounded-lg bg-white px-6 py-4">
+                  <Image
+                    src="/images/srem-logo.png"
+                    alt="SREM Technologies"
+                    width={180}
+                    height={80}
+                    className="h-16 w-auto object-contain"
+                  />
+                </div>
+              </div>
               <span className="inline-flex items-center gap-2 rounded-full border border-blue-500/30 bg-blue-500/10 px-5 py-2 text-sm font-semibold text-blue-400">
                 <span>✦</span>
-                Authorized Nigeria Distributor
+                Authorised Distributor in Nigeria & Sub-Saharan Africa
               </span>
 
               <h2 className="mt-8 text-3xl font-bold tracking-tight text-white sm:text-5xl">
-                PT & MPI Products
+                SREM Technologies
+                <span className="block text-blue-400">
+                  NDT Products & Solutions
+                </span>
               </h2>
 
               <p className="mx-auto mt-7 max-w-3xl text-base leading-8 text-slate-400 sm:text-lg">
-                We provide direct access to high-performance Penetrant Testing
-                (PT) and Magnetic Particle Inspection (MPI) products backed by{" "}
+                Through our relationship with{" "}
                 <span className="font-semibold text-white">
-                  SREM TECHNOLOGIES&apos;
-                </span>{" "}
-                decades of expertise.
+                  SREM TECHNOLOGIES
+                </span>
+                , we provide access to a range of non-destructive testing
+                products, consumables and specialised solutions for industrial
+                inspection applications. Our offering includes products for
+                penetrant testing, magnetic particle inspection, ultrasonic
+                testing and other inspection requirements.
               </p>
 
               <div className="mt-12 grid gap-4 md:grid-cols-3">
-                <div className="flex items-center justify-center gap-3 border border-white/10 bg-[#0d2034] px-5 py-6">
-                  <span className="text-xl text-blue-400">✓</span>
-                  <span className="text-sm font-medium text-white">
-                    ISO 9001:2015 Certified
-                  </span>
-                </div>
-
-                <div className="flex items-center justify-center gap-3 border border-white/10 bg-[#0d2034] px-5 py-6">
-                  <span className="text-xl text-blue-400">✓</span>
-                  <span className="text-sm font-medium text-white">
-                    Strict Quality Controls
-                  </span>
-                </div>
-
-                <div className="flex items-center justify-center gap-3 border border-white/10 bg-[#0d2034] px-5 py-6">
-                  <span className="text-xl text-blue-400">✓</span>
-                  <span className="text-sm font-medium text-white">
-                    Reliable Inspection Results
-                  </span>
-                </div>
+                {[
+                  "NDT Products & Consumables",
+                  "Industrial Inspection Solutions",
+                  "Technical Product Support",
+                ].map((item) => (
+                  <div
+                    key={item}
+                    className="flex items-center justify-center gap-3 border border-white/10 bg-[#0d2034] px-5 py-6"
+                  >
+                    <span className="text-xl text-blue-400">✓</span>
+                    <span className="text-sm font-medium text-white">
+                      {item}
+                    </span>
+                  </div>
+                ))}
               </div>
             </div>
           </ScrollReveal>
@@ -502,12 +545,12 @@ export default function Home() {
                 </p>
               </div>
 
-              <a
+              <Link
                 href="/products"
                 className="inline-flex border border-blue-500/50 px-6 py-4 text-sm font-semibold text-blue-400 transition hover:bg-blue-600 hover:text-white"
               >
                 Explore Product Catalogue →
-              </a>
+              </Link>
             </div>
           </ScrollReveal>
 
@@ -518,28 +561,28 @@ export default function Home() {
                   code: "FLUXO 3",
                   name: "Black Magnetic Ink",
                   category: "Magnetic Particle Inspection",
-                  image: "/images/fluxo-3.jpg",
+                  image: "/images/products/fluxo-3.jpg",
                   number: "01",
                 },
                 {
                   code: "FLUXO 4",
                   name: "White Contrast Paint",
                   category: "Magnetic Particle Inspection",
-                  image: "/images/fluxo-4.jpg",
+                  image: "/images/products/fluxo-4.jpg",
                   number: "02",
                 },
                 {
                   code: "FLUXO P125",
                   name: "Red Dye Penetrant",
                   category: "Penetrant Testing",
-                  image: "/images/fluxo-p125.jpg",
+                  image: "/images/products/fluxo-p125.jpg",
                   number: "03",
                 },
                 {
                   code: "FLUXO R175",
                   name: "Developer",
                   category: "Penetrant Testing",
-                  image: "/images/fluxo-r175.jpg",
+                  image: "/images/products/fluxo-r175.jpg",
                   number: "04",
                 },
               ].map((product) => (
@@ -601,12 +644,12 @@ export default function Home() {
                 </p>
               </div>
 
-              <a
+              <Link
                 href="/products"
                 className="mt-6 inline-block bg-blue-600 px-6 py-4 text-sm font-semibold transition hover:bg-blue-500 md:mt-0"
               >
                 Browse All Products →
-              </a>
+              </Link>
             </div>
           </ScrollReveal>
         </div>
@@ -636,12 +679,12 @@ export default function Home() {
                 </p>
               </div>
 
-              <a
+              <Link
                 href="/projects"
                 className="inline-flex border border-blue-500/50 px-6 py-4 text-sm font-semibold text-blue-400 transition hover:bg-blue-600 hover:text-white"
               >
                 Explore Our Projects →
-              </a>
+              </Link>
             </div>
           </ScrollReveal>
 
@@ -755,21 +798,21 @@ export default function Home() {
               {[
                 {
                   number: "01",
-                  title: "Company Registrations",
+                  title: "Quality & Safety",
                   description:
-                    "Business registration and relevant industry registration documentation.",
+                    "Commitment to quality assurance, safe working practices and responsible service delivery across all our operations.",
                 },
                 {
                   number: "02",
-                  title: "Quality & Safety",
+                  title: "Industry Credentials",
                   description:
-                    "A commitment to quality assurance, safe working practices and responsible operations.",
+                    "Relevant industry qualifications, technical credentials and supporting documentation that demonstrate our commitment to professional standards.",
                 },
                 {
                   number: "03",
-                  title: "Industry Credentials",
+                  title: "Technical Capabilities",
                   description:
-                    "Relevant industry credentials and supporting documentation for our operations.",
+                    "Skilled personnel, technical resources and inspection solutions to support diverse industrial and engineering operations.",
                 },
               ].map((item) => (
                 <div
@@ -813,9 +856,9 @@ export default function Home() {
               </h2>
 
               <p className="mt-6 leading-8 text-slate-600">
-                Our company profile features organizations across the oil and
-                gas, petrochemical, marine, energy, aviation, construction and
-                industrial sectors.
+                Building trusted relationships with organizations across the
+                energy, oil and gas, marine, construction and industrial sectors
+                through reliable technical services and professional support.
               </p>
             </div>
           </ScrollReveal>
@@ -975,6 +1018,66 @@ export default function Home() {
                 Our team will review your enquiry and respond using the contact
                 details provided in your email.
               </p>
+            </div>
+          </ScrollReveal>
+        </div>
+      </section>
+
+      {/* LOCATION */}
+      <section className="border-t border-white/10 bg-[#0a1929]">
+        <div className="mx-auto grid max-w-7xl items-center gap-14 px-6 py-24 lg:grid-cols-2 lg:px-10 lg:py-28">
+          <ScrollReveal direction="left">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-blue-400">
+                Find Our Office
+              </p>
+
+              <h2 className="mt-5 text-3xl font-bold leading-tight sm:text-5xl">
+                Based in
+                <span className="block text-blue-400">
+                  Port Harcourt, Nigeria.
+                </span>
+              </h2>
+
+              <p className="mt-7 leading-8 text-slate-400">
+                Kaotheem Energy Services Limited operates from Port Harcourt,
+                Rivers State, Nigeria. Contact our team for enquiries and
+                business discussions.
+              </p>
+
+              <p className="mt-7 font-medium leading-8 text-white">
+                No. 11 Olumeni Street,
+                <br />
+                Forces Avenue, Old GRA,
+                <br />
+                Port Harcourt, Rivers State,
+                <br />
+                Nigeria.
+              </p>
+
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=No.+11+Olumeni+Street%2C+Forces+Avenue%2C+Old+GRA%2C+Port+Harcourt%2C+Nigeria"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-9 inline-flex items-center gap-3 border-b border-blue-500 pb-3 text-sm font-semibold text-blue-400 transition hover:text-white"
+              >
+                Find Us on Google Maps →
+              </a>
+            </div>
+          </ScrollReveal>
+
+          <ScrollReveal direction="right">
+            <div className="overflow-hidden border border-white/10 bg-[#0b1b2b]">
+              <iframe
+                title="Kaotheem Energy Services office location"
+                src="https://maps.google.com/maps?q=No.%2011%20Olumeni%20Street%2C%20Forces%20Avenue%2C%20Old%20GRA%2C%20Port%20Harcourt%2C%20Rivers%20State%2C%20Nigeria&output=embed"
+                width="100%"
+                height="450"
+                style={{ border: 0 }}
+                loading="lazy"
+                allowFullScreen
+                referrerPolicy="no-referrer-when-downgrade"
+              />
             </div>
           </ScrollReveal>
         </div>

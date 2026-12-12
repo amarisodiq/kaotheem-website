@@ -25,13 +25,13 @@ export default function Footer() {
     <footer className="bg-[#040D19] px-6 pb-8 pt-16 text-white md:px-12 lg:px-20">
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-12 border-b border-white/10 pb-12 md:grid-cols-2 lg:grid-cols-4">
-
           {/* Company */}
           <div>
             <Link href="/" className="inline-block">
               <Image
                 src="/images/kaotheem-logo2.png"
                 alt="Kaotheem Energy Services Ltd"
+                loading="eager"
                 width={180}
                 height={120}
                 className="h-20 w-auto object-contain"
@@ -78,7 +78,6 @@ export default function Footer() {
             <h4 className="font-semibold">Contact Information</h4>
 
             <div className="mt-6 space-y-5 text-sm text-slate-400">
-
               {/* Phone */}
               <a
                 href="tel:+2348160029024"
@@ -152,10 +151,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <div className="flex flex-col justify-between gap-4 pt-8 text-xs text-slate-500 md:flex-row">
-          <p>
-            © 2026 Kaotheem Energy Services Ltd. All
-            rights reserved.
-          </p>
+          <p>© 2026 Kaotheem Energy Services Ltd. All rights reserved.</p>
 
           <p>Engineering Excellence. Trusted Solutions.</p>
         </div>
