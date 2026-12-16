@@ -1,106 +1,115 @@
-
 import type { Metadata } from "next";
 import ServiceDetailLayout from "@/components/services/ServiceDetailLayout";
 
 export const metadata: Metadata = {
-  title: "Training & Consultancy Services in Nigeria",
+  title: "NDT Training & Technical Consultancy in Nigeria",
   description:
-    "Kaotheem Energy Services provides training and consultancy support for industrial and oil and gas operations.",
+    "Kaotheem Energy Services provides NDT training support and technical consultancy covering ultrasonic testing, radiographic testing, magnetic particle testing and penetrant testing in Nigeria.",
   alternates: {
     canonical: "/services/training-consultancy",
+  },
+  openGraph: {
+    title: "NDT Training & Technical Consultancy | Kaotheem",
+    description:
+      "Explore NDT training programmes covering UT, PAUT, TOFD, RT, MT and PT, alongside technical consultancy for industrial inspection operations.",
+    url: "/services/training-consultancy",
+    siteName: "Kaotheem Energy Services Ltd",
+    type: "website",
   },
 };
 
 export default function TrainingConsultancyPage() {
   return (
     <ServiceDetailLayout
-      eyebrow="Professional Development"
-      title="Training &"
+      eyebrow="NDT Training & Technical Development"
+      title="NDT Training &"
       highlightedTitle="Consultancy"
-      description="Technical training and consultancy support designed to strengthen industrial knowledge, operational practices and workforce capabilities."
-      heroImage="/images/engineering-team.jpeg"
-      heroImageAlt="Engineering professionals"
+      description="Developing technical knowledge and inspection capabilities through NDT training support, specialised testing methods and technical consultancy for industrial applications."
+      heroImage="/images/services/ndt-trainees-classroom-training.webp"
+      heroImageAlt="Non-destructive testing inspection activity"
+
       introEyebrow="Training & Consultancy"
-      introTitle="Building Technical Knowledge and Capability"
+      introTitle="Building Expertise in Non-Destructive Testing"
       introParagraphs={[
-        "Technical knowledge and competent personnel are important to effective industrial operations.",
-        "Kaotheem Energy Services provides training and consultancy support based on client requirements, project objectives and relevant industry practices.",
+        "Non-Destructive Testing plays an important role in assessing material condition, identifying discontinuities and supporting the integrity of industrial assets without damaging the components being examined. Understanding inspection methods, equipment and applicable procedures is essential to effective NDT operations.",
+        "Kaotheem Energy Services provides NDT training and technical consultancy for organisations and personnel involved in inspection and asset integrity activities. Our training covers conventional and advanced testing methods, inspection techniques, equipment applications and practical understanding of industrial inspection requirements. Participants who successfully complete the training receive a Certificate of Completion from Kaotheem Energy Services.",
       ]}
-      introImage="/images/project-team.jpeg"
-      introImageAlt="Industrial project team"
-      capabilitiesEyebrow="Our Capabilities"
-      capabilitiesTitle="Training & Consultancy Support"
-      capabilitiesDescription="Training and consultancy activities can be structured around the needs of organisations and their workforce."
+      introImage="/images/services/ndt-inspection-demonstration.webp"
+      introImageAlt="Industrial NDT technician carrying out inspection work"
+
+      capabilitiesEyebrow="NDT Programs"
+      capabilitiesTitle="NDT Training Programs"
+      capabilitiesDescription="Technical training programmes covering conventional and specialised non-destructive testing methods, inspection techniques and industrial applications."
       capabilities={[
         {
           number: "01",
-          title: "Technical Training",
+          title: "Ultrasonic Testing (UT)",
           description:
-            "Training support covering relevant technical subjects and industrial work practices.",
+            "Training areas include Conventional UT, Phased Array Ultrasonic Testing (PAUT), Time of Flight Diffraction (TOFD) and Corrosion Mapping.",
         },
         {
           number: "02",
-          title: "NDT Training Support",
+          title: "Radiographic Testing (RT)",
           description:
-            "Knowledge development support relating to non-destructive testing methods and applications.",
+            "Training areas include Conventional Radiographic Testing, Digital Radiography, Radiographic Film Interpretation and Radiation Safety.",
         },
         {
           number: "03",
-          title: "Safety Awareness",
+          title: "Magnetic Particle Testing (MT)",
           description:
-            "Workplace safety awareness and guidance for industrial environments.",
+            "Training areas include Visible Magnetic Particle Testing, Fluorescent Magnetic Particle Testing, Yoke Techniques and Prod Techniques.",
         },
         {
           number: "04",
-          title: "Technical Consultancy",
+          title: "Penetrant Testing (PT)",
           description:
-            "Technical guidance and advisory support based on defined project requirements.",
+            "Training areas include Visible Penetrant Testing, Fluorescent Penetrant Testing, Water-Washable Penetrants and Post-Emulsifiable Penetrants.",
         },
         {
           number: "05",
-          title: "Workforce Development",
+          title: "Eddy Current Testing (ET)",
           description:
-            "Support for developing technical knowledge and workplace capabilities.",
-        },
-        {
-          number: "06",
-          title: "Operational Guidance",
-          description:
-            "Guidance on work practices and operational requirements for industrial projects.",
+            "Training areas include conventional Eddy Current Testing, surface inspection, tube inspection, conductivity measurement and electromagnetic testing applications.",
         },
       ]}
+
       applicationsEyebrow="Who We Support"
-      applicationsTitle="Industries and Professionals"
-      applicationsDescription="Training and consultancy support for organisations and personnel working in industrial environments."
+      applicationsTitle="Supporting NDT Professionals & Industrial Operations"
+      applicationsDescription="NDT training support and technical consultancy for organisations and personnel involved in inspection, quality control and asset integrity."
       applications={[
-        "Oil and Gas Companies",
-        "Industrial Operators",
-        "Inspection Personnel",
-        "Engineering Teams",
-        "Technical Workforce",
-        "Project Organisations",
+        "Oil and Gas Operators",
+        "NDT Technicians",
+        "Inspection Companies",
+        "Welding and Fabrication Teams",
+        "Asset Integrity Personnel",
+        "Industrial Maintenance Teams",
       ]}
+
       relatedTitle="Explore Related Services"
-      relatedDescription="Explore other services that support technical performance and industrial operations."
+      relatedDescription="Explore our inspection and technical services supporting industrial quality control and asset integrity."
       relatedLinks={[
         {
           title: "Conventional NDT",
-          description: "Conventional non-destructive testing services.",
+          description:
+            "Conventional non-destructive testing and inspection methods.",
           href: "/services/conventional-ndt",
         },
         {
           title: "Advanced NDT",
-          description: "Advanced inspection methods and technologies.",
+          description:
+            "Advanced inspection technologies and specialised testing methods.",
           href: "/services/advanced-ndt",
         },
         {
-          title: "Manpower Supply",
-          description: "Personnel support for industrial projects.",
-          href: "/services/manpower-supply",
+          title: "Asset Integrity",
+          description:
+            "Inspection and assessment support for industrial assets.",
+          href: "/services/asset-integrity",
         },
       ]}
-      finalTitle="Looking for Training or Technical Guidance?"
-      finalDescription="Contact our team to discuss your training and consultancy requirements."
+
+      finalTitle="Looking to Strengthen Your NDT Capabilities?"
+      finalDescription="Contact Kaotheem Energy Services to discuss NDT training support, specialised inspection methods and technical consultancy requirements."
     />
   );
 }
