@@ -1,13 +1,20 @@
-
 import type { Metadata } from "next";
 import ServiceDetailLayout from "@/components/services/ServiceDetailLayout";
 
 export const metadata: Metadata = {
   title: "Engineering & Procurement Services in Nigeria",
   description:
-    "Kaotheem Energy Services provides engineering and procurement support for industrial and oil and gas projects.",
+    "Kaotheem Energy Services provides engineering support, industrial equipment sourcing, materials procurement and supplier coordination for oil and gas and industrial projects in Nigeria.",
   alternates: {
     canonical: "/services/engineering-procurement",
+  },
+  openGraph: {
+    title: "Engineering & Procurement Services | Kaotheem",
+    description:
+      "Engineering coordination, equipment sourcing and procurement support for industrial and oil and gas projects in Nigeria.",
+    url: "/services/engineering-procurement",
+    siteName: "Kaotheem Energy Services Ltd",
+    type: "website",
   },
 };
 
@@ -23,10 +30,10 @@ export default function EngineeringProcurementPage() {
       introEyebrow="Engineering & Procurement"
       introTitle="Supporting Projects from Planning to Delivery"
       introParagraphs={[
-        "Successful industrial projects require effective engineering coordination and reliable procurement of suitable equipment and materials.",
-        "Kaotheem Energy Services provides engineering and procurement support based on project specifications, technical requirements and client needs.",
+        "Industrial projects depend on effective engineering coordination, technical planning and the timely sourcing of suitable equipment and materials.",
+        "Kaotheem Energy Services provides engineering and procurement support guided by project specifications, technical requirements and client needs.",
       ]}
-      introImage="/images/project-team.jpeg"
+      introImage="/images/services/procurement.webp"
       introImageAlt="Industrial project team"
       capabilitiesEyebrow="Our Capabilities"
       capabilitiesTitle="Engineering & Procurement Support"
