@@ -171,7 +171,7 @@ const services = [
       "Tank preparation",
       "Waste handling",
     ],
-    href: "/services/tank-cleaning",
+    href: "/services/tank-cleaning-desludging",
   },
   {
     number: "11",
