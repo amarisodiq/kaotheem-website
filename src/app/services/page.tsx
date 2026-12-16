@@ -227,7 +227,7 @@ const services = [
       "Technical data management",
       "Digital workflow support",
     ],
-    href: "/services/software-solutions",
+    href: "/services/engineering-software-solutions",
   },
   {
     number: "15",
