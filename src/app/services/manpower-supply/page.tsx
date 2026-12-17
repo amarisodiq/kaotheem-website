@@ -1,106 +1,147 @@
-
 import type { Metadata } from "next";
 import ServiceDetailLayout from "@/components/services/ServiceDetailLayout";
 
 export const metadata: Metadata = {
   title: "Manpower Supply Services in Nigeria",
   description:
-    "Kaotheem Energy Services provides manpower supply support for industrial, engineering and oil and gas projects.",
-  alternates: {
-    canonical: "/services/manpower-supply",
+    "Kaotheem Energy Services provides manpower supply solutions for oil and gas, marine, offshore, and industrial projects across Nigeria.",
+  openGraph: {
+    title: "Manpower Supply Services in Nigeria",
+    description:
+      "Reliable manpower supply solutions for oil and gas, marine, offshore, and industrial operations.",
+    images: ["/images/engineering-team.jpeg"],
   },
 };
+
+const faqs = [
+  {
+    question: "What types of personnel does Kaotheem supply?",
+    answer:
+      "Kaotheem provides manpower solutions for industrial, oil and gas, marine, and offshore operations. Personnel requirements are assessed based on the role, project scope, and required qualifications.",
+  },
+  {
+    question: "Can Kaotheem provide technical and skilled personnel?",
+    answer:
+      "Yes. Manpower requirements can include technical and skilled personnel for inspection, engineering, maintenance, marine, and other industrial activities, subject to availability and suitability.",
+  },
+  {
+    question: "Does Kaotheem verify personnel qualifications?",
+    answer:
+      "Personnel documentation and relevant qualifications can be reviewed as part of the mobilisation and selection process, based on the client's requirements.",
+  },
+  {
+    question: "Can companies request manpower for specific projects?",
+    answer:
+      "Yes. Clients can contact Kaotheem with their project scope, required positions, number of personnel, and expected mobilisation date for review.",
+  },
+  {
+    question: "How can I request manpower services?",
+    answer:
+      "You can contact our team by email at info@kaotheem.com or by phone to discuss your manpower requirements.",
+  },
+];
 
 export default function ManpowerSupplyPage() {
   return (
     <ServiceDetailLayout
-      eyebrow="Workforce Solutions"
+      eyebrow="Our Services"
       title="Manpower"
       highlightedTitle="Supply"
-      description="Workforce support for industrial and engineering projects, helping clients meet their personnel and operational requirements."
-      heroImage="/images/industrial-maintenance-team.jpeg"
-      heroImageAlt="Industrial maintenance personnel"
-      introEyebrow="Manpower Supply"
-      introTitle="Providing Workforce Support"
+      description="Providing skilled and qualified personnel to support oil and gas, marine, offshore, and industrial operations. We work with clients to understand their workforce requirements and identify suitable personnel for their projects."
+
+      heroImage="/images/services/industrial-manpower-supply-team.webp"
+      heroImageAlt="Industrial manpower supply team for offshore and marine operations"
+
+      introEyebrow="Manpower Solutions"
+      introTitle="The Right People for Your Operations"
       introParagraphs={[
-        "Industrial projects depend on personnel with the appropriate experience, skills and understanding of site requirements.",
-        "Kaotheem Energy Services provides manpower supply support based on client specifications, project scope and personnel requirements.",
+        "Having the right personnel is essential to the successful delivery of industrial and offshore projects. Kaotheem Energy Services provides manpower supply solutions to help clients meet their operational and project workforce requirements.",
+        "We support workforce requirements across technical, engineering, inspection, maintenance, marine, and other industrial activities. Our approach considers the required skills, experience, qualifications, and project scope.",
+        "Whether you require personnel for a specific project or ongoing operational activities, our team can discuss your requirements and work towards identifying suitable manpower.",
       ]}
-      introImage="/images/engineering-team.jpeg"
-      introImageAlt="Engineering team"
-      capabilitiesEyebrow="Our Capabilities"
-      capabilitiesTitle="Manpower Supply Support"
-      capabilitiesDescription="Personnel requirements can be assessed according to project scope, technical needs and operational demands."
+      introImage="/images/services/industrial-manpower-personnel-supply.webp"
+      introImageAlt="Industrial personnel working on offshore and marine operations"
+
+      capabilitiesEyebrow="What We Provide"
+      capabilitiesTitle="Our Manpower Supply Services"
+      capabilitiesDescription="Manpower solutions based on your operational needs, project requirements, and required personnel qualifications."
       capabilities={[
         {
           number: "01",
           title: "Technical Personnel",
           description:
-            "Personnel support for technical and industrial project activities.",
+            "Supply of technical personnel for industrial, engineering, and operational activities.",
         },
         {
           number: "02",
-          title: "NDT Personnel",
+          title: "Engineering Personnel",
           description:
-            "Personnel support for non-destructive testing and inspection activities, subject to verified qualifications.",
+            "Manpower solutions for engineering projects and related technical assignments.",
         },
         {
           number: "03",
-          title: "Engineering Personnel",
+          title: "NDT and Inspection Personnel",
           description:
-            "Workforce support for engineering and technical project requirements.",
+            "Personnel for non-destructive testing, inspection, and quality-related activities, subject to required qualifications.",
         },
         {
           number: "04",
-          title: "Skilled Workforce",
+          title: "Maintenance Personnel",
           description:
-            "Supply support for skilled personnel required for industrial operations.",
+            "Workforce solutions for industrial maintenance, repair, and facility support activities.",
         },
         {
           number: "05",
-          title: "Project Personnel",
+          title: "Marine and Offshore Personnel",
           description:
-            "Personnel support for temporary and project-based workforce requirements.",
+            "Manpower requirements for marine and offshore operations, based on project needs and personnel suitability.",
         },
         {
           number: "06",
-          title: "Workforce Coordination",
+          title: "Personnel Documentation",
           description:
-            "Coordination support based on agreed personnel requirements and project arrangements.",
+            "Review and coordination of relevant personnel profiles, qualifications, and supporting documents for mobilisation.",
         },
       ]}
-      applicationsEyebrow="Who We Support"
-      applicationsTitle="Industries and Projects"
-      applicationsDescription="Manpower support for organisations operating across industrial and infrastructure sectors."
+
+      applicationsEyebrow="Industries We Serve"
+      applicationsTitle="Supporting Different Industries"
+      applicationsDescription="Our manpower supply solutions are intended to support workforce requirements across a range of industrial and operational environments."
       applications={[
         "Oil and Gas",
-        "Offshore Operations",
+        "Marine Operations",
+        "Offshore Projects",
         "Industrial Facilities",
-        "Engineering Projects",
-        "Construction Projects",
-        "Inspection Operations",
+        "Engineering and Construction",
+        "Inspection and Maintenance",
       ]}
-      relatedTitle="Explore Related Services"
-      relatedDescription="Explore other services that support industrial project delivery."
+
+      relatedTitle="Related Services"
+      relatedDescription="Explore other Kaotheem services that complement our manpower solutions."
       relatedLinks={[
         {
+          title: "Crewing Services",
+          description:
+            "Personnel solutions for marine, offshore, and vessel operations.",
+          href: "/services/crewing-services",
+        },
+        {
           title: "Training & Consultancy",
-          description: "Technical training and consultancy support.",
+          description:
+            "Technical training and consultancy for industrial and NDT activities.",
           href: "/services/training-consultancy",
         },
         {
-          title: "Conventional NDT",
-          description: "Conventional non-destructive testing services.",
-          href: "/services/conventional-ndt",
-        },
-        {
-          title: "Engineering & Procurement",
-          description: "Engineering and procurement support.",
-          href: "/services/engineering-procurement",
+          title: "Ship Management",
+          description: "Support for vessel management and marine operations.",
+          href: "/services/ship-management",
         },
       ]}
-      finalTitle="Looking for Qualified Project Personnel?"
-      finalDescription="Contact our team to discuss your manpower requirements and project needs."
+
+      faqs={faqs}
+
+      finalTitle="Looking for Qualified Personnel?"
+      finalDescription="Contact Kaotheem Energy Services to discuss your manpower requirements and project needs."
     />
   );
 }
