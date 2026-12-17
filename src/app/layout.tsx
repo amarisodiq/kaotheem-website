@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -15,7 +14,6 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-
 export const metadata: Metadata = {
   metadataBase: new URL("https://kaotheem.com"),
 
@@ -25,16 +23,41 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Kaotheem Energy Services Ltd is a Nigerian engineering company providing non-destructive testing (NDT), industrial inspection, asset integrity and specialized engineering services.",
+    "Kaotheem Energy Services Ltd is a Nigerian engineering and industrial services company providing non-destructive testing (NDT), advanced NDT, industrial inspection, asset integrity, engineering, equipment solutions and offshore support services.",
+
+  applicationName: "Kaotheem Energy Services Ltd",
+
+  alternates: {
+    canonical: "/",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
 
   openGraph: {
     title: "Kaotheem Energy Services Ltd",
     description:
-      "NDT, industrial inspection, asset integrity and engineering services in Nigeria.",
+      "Professional NDT, advanced inspection, asset integrity, engineering and industrial services in Nigeria.",
     url: "https://kaotheem.com",
     siteName: "Kaotheem Energy Services Ltd",
     locale: "en_NG",
     type: "website",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Kaotheem Energy Services Ltd",
+    description:
+      "NDT, industrial inspection, asset integrity and engineering services in Nigeria.",
   },
 };
 
