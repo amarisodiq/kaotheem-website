@@ -213,7 +213,7 @@ const services = [
       "Inspection accessories",
       "NDT supplies",
     ],
-    href: "/services/ndt-consumables",
+    href: "/products",
   },
   {
     number: "14",
