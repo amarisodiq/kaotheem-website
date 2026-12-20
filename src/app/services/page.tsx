@@ -301,17 +301,20 @@ const services = [
   },
   {
     number: "20",
-    title: "Maintenance & Repair Services",
+    title: "Fabrication / Maintenance & Repair Services",
     description:
-      "Maintenance and repair support for industrial equipment, machinery, systems and facilities.",
-    category: "Maintenance",
+      "Industrial fabrication, structural steelwork, pipe fabrication, welding, equipment repairs and maintenance solutions for oil and gas and industrial facilities.",
+    category: "Fabrication",
     scope: [
-      "Preventive maintenance",
-      "Corrective maintenance",
-      "Equipment repairs",
-      "Technical support",
+      "Structural steel fabrication",
+      "Pipe fabrication and welding",
+      "Metal fabrication and equipment assembly",
+      "Equipment installation and modification",
+      "Preventive and corrective maintenance",
+      "Industrial equipment repairs",
+      "Shutdown and turnaround maintenance",
     ],
-    href: "/services/maintenance-repair",
+    href: "/services/fabrication-maintenance-repair",
   },
   {
     number: "21",

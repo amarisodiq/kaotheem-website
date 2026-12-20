@@ -143,10 +143,10 @@ export default function ElectricalServicesPage() {
           href: "/services/mechanical",
         },
         {
-          title: "Maintenance & Repair",
+          title: "Fabrication / Maintenance & Repair",
           description:
             "Industrial maintenance and repair services for equipment and facilities.",
-          href: "/services/maintenance-repair",
+          href: "/services/fabrication-maintenance-repair",
         },
       ]}
 

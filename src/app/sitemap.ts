@@ -38,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services/manpower-supply",
 
     // Maintenance and technical services
-    "/services/maintenance-repair",
+    "/services/fabrication-maintenance-repair",
     "/services/electrical",
     "/services/instrumentation",
     "/services/fabric-maintenance",

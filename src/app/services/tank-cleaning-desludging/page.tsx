@@ -142,10 +142,10 @@ export default function TankCleaningDesludgingPage() {
           href: "/services/conventional-ndt",
         },
         {
-          title: "Maintenance & Repair",
+          title: "Fabrication / Maintenance & Repair",
           description:
-            "Maintenance and repair support for industrial facilities.",
-          href: "/services/maintenance-repair",
+            "Fabrication, maintenance and repair support for industrial facilities.",
+          href: "/services/fabrication-maintenance-repair",
         },
       ]}
 

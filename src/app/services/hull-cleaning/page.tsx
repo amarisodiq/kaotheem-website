@@ -142,10 +142,10 @@ export default function HullCleaningPage() {
           href: "/services/rope-access",
         },
         {
-          title: "Maintenance & Repair",
+          title: "Fabrication / Maintenance & Repair",
           description:
-            "Maintenance and repair services for industrial and marine facilities.",
-          href: "/services/maintenance-repair",
+            "Fabrication, maintenance and repair support for industrial and marine facilities.",
+          href: "/services/fabrication-maintenance-repair",
         },
       ]}
 

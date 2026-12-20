@@ -97,6 +97,11 @@ const nextConfig: NextConfig = {
         destination: "/services",
         permanent: true,
       },
+      {
+        source: "/services/maintenance-repair",
+        destination: "/services/fabrication-maintenance-repair",
+        permanent: true,
+      },
     ];
   },
 };

@@ -46,7 +46,10 @@ const services = [
   { name: "Ship Chartering", href: "/services/ship-chartering" },
   { name: "Ship Management", href: "/services/ship-management" },
   { name: "Manpower Supply", href: "/services/manpower-supply" },
-  { name: "Maintenance & Repair", href: "/services/maintenance-repair" },
+  {
+    name: "Fabrication / Maintenance & Repair",
+    href: "/services/fabrication-maintenance-repair",
+  },
   { name: "Electrical Services", href: "/services/electrical" },
   { name: "Instrumentation", href: "/services/instrumentation" },
   { name: "Fabric Maintenance", href: "/services/fabric-maintenance" },
